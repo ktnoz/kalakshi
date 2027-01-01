@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kalakshi.ge/sitemap.xml
