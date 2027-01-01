@@ -4,7 +4,7 @@
 <script>let mode='';try{mode=localStorage.getItem('mode')||''}catch{}
 function pal(){const h=new Date().getHours(),p=mode=='ghame'||mode=='beton'?mode:h>=20||h<6?'ghame':'beton';document.documentElement.dataset.pal=p;return p}pal()</script>
 <meta name="description" content="Find out what's on in the city. Concerts, clubs, jazz, theatre, kids events and exhibitions in Tbilisi: time, place, price and link in one calendar.">
-<link rel="canonical" href="https://kalakshi.ge/en/"><link rel="alternate" hreflang="ka" href="https://kalakshi.ge/"><link rel="alternate" hreflang="en" href="https://kalakshi.ge/en/"><link rel="alternate" hreflang="x-default" href="https://kalakshi.ge/"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://kalakshi.ge/en/"><link rel="alternate" hreflang="ka" href="https://kalakshi.ge/"><link rel="alternate" hreflang="en" href="https://kalakshi.ge/en/"><link rel="alternate" hreflang="x-default" href="https://kalakshi.ge/"><link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:site_name" content="kalakshi.ge"><meta property="og:url" content="https://kalakshi.ge/en/">
 <meta property="og:title" content="kalakshi.ge: events in Tbilisi, today and this weekend"><meta property="og:description" content="Find out what's on in the city. Concerts, clubs, jazz, theatre, kids events and exhibitions in Tbilisi: time, place, price and link in one calendar."><meta property="og:image" content="https://kalakshi.ge/og-en.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -43,7 +43,7 @@ a{color:inherit}button,input{font:inherit;color:inherit}button{cursor:pointer}
 @keyframes d{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
 @media(max-width:560px){.hero .in{grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:4px}.hero .l{padding-block:22px 18px}.hero svg{height:auto}.hero h1{font-size:12vw}#say{font-size:13px;padding:7px 9px;margin-top:0;border-radius:14px}}
 </style>
-<header class="hero"><div class="in top"><div class="sw" role="group" aria-label="Colour mode"><button type="button" data-mode="beton"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.500"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>Day</button><button type="button" data-mode="ghame"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg>Night</button></div><nav class="sw" aria-label="Language"><a href="/" lang="ka" hreflang="ka" aria-label="ქართული">ქარ</a><a href="/en/" lang="en" hreflang="en" aria-label="English" aria-current="true">ENG</a></nav></div><div class="in"><div class="l"><h1 class="logo" translate="no">kalakshi<span>.ge</span></h1>
+<header class="hero"><div class="in top"><nav class="lg" aria-label="Language"><a href="../" lang="ka" hreflang="ka" title="ქართული" aria-label="ქართული"><svg viewBox="0 0 30 30" aria-hidden="true"><path fill="#fff" d="M0 0h30v30H0z"/><path fill="#e8112d" d="M12.300 0h5.400v30h-5.400zM0 12.300h30v5.400H0z"/><g fill="#e8112d"><path id="bx" d="M7.200 4.700h1.800v2.300h2.300v1.800H9v2.300H7.200V8.800H4.900V7h2.300z"/><use href="#bx" x="13.800"/><use href="#bx" y="14.200"/><use href="#bx" x="13.800" y="14.200"/></g></svg></a><a href="./" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 30 30" aria-hidden="true"><path fill="#1f3a7a" d="M0 0h30v30H0z"/><path stroke="#fff" stroke-width="6" d="M0 0l30 30M30 0L0 30"/><path stroke="#d22f3a" stroke-width="2.400" d="M0 0l30 30M30 0L0 30"/><path stroke="#fff" stroke-width="9" d="M15 0v30M0 15h30"/><path stroke="#d22f3a" stroke-width="5" d="M15 0v30M0 15h30"/></svg></a></nav><button id="dn" type="button" aria-label="Night mode" title="Day / night"><svg class="mo" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg><svg class="su" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.500"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M5 5l1.700 1.700M17.300 17.300L19 19M19 5l-1.700 1.700M6.700 17.300L5 19"/></svg></button></div><div class="in"><div class="l"><h1 class="logo" translate="no">kalakshi<span>.ge</span></h1>
 <p class="sl">Find out what's on in the city.</p>
 <p>“Kalakshi” is Georgian for “in the city”. All of Tbilisi in one calendar: we pick a few a day, you pick the rest.</p>
 <div class="acts"><button class="btn" id="plan">Plan my night</button><button class="btn alt" id="rnd">Let the khinkali decide</button><a class="btn alt" href="#packs">Ready-made routes</a></div></div>
@@ -553,15 +553,14 @@ html[data-pal=ghame] .d em:not(.dance-c):not(.jazz-c){color:var(--ink)}html[data
 @media(max-width:560px){.hero .logo{font-size:11.6vw}.logo span{border-width:2px}}
 </style>
 <style>
-.hero .top{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;padding-top:14px}
-.sw{display:flex;border:3px solid var(--ink);border-radius:99px;background:var(--card);overflow:hidden}
-.sw :is(button,a){display:flex;align-items:center;gap:7px;min-height:44px;padding:0 15px;border:0;background:none;color:var(--ink);font-size:15px;font-weight:800;text-decoration:none}
-.sw svg,.hero .sw svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.sw :is([aria-pressed=true],[aria-current=true]){background:var(--ink);color:#fff}html[data-pal=ghame] .sw{border-color:var(--card)}
-.sw :focus-visible{outline-offset:-5px;outline-color:var(--sun)}
-@media(max-width:560px){.hero .top{justify-content:space-between}.sw :is(button,a){padding:0 13px}}
+.hero .top{display:flex;justify-content:flex-end;align-items:center;gap:6px;position:absolute;inset:10px 0 auto;z-index:2;pointer-events:none}.top>*{pointer-events:auto}
+.lg{display:flex}.lg a{display:grid;place-items:center;width:40px;height:44px}.hero .lg svg{width:24px;height:24px;border-radius:50%;opacity:.5;transition:opacity .15s,transform .15s}
+.lg a:hover svg{opacity:1;transform:scale(1.08)}.hero .lg a[aria-current] svg{opacity:1;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--fg)}
+#dn{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:none;color:var(--fg)}.hero #dn svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:rotate .25s}#dn:hover svg{rotate:18deg}
+html:not([data-pal=ghame]) #dn .su,html[data-pal=ghame] #dn .mo{display:none}
+@media(max-width:560px){.hero .top{position:static;padding-top:6px;margin-bottom:-20px}}
 html[data-pal=ghame] .hero .logo span{border-color:var(--sun)}
 </style>
-<script>{const B=[...document.querySelectorAll('[data-mode]')],go=()=>{const p=pal();B.forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode==p))};go();setInterval(go,6e4);
-B.forEach(b=>b.onclick=()=>{try{localStorage.setItem('mode',b.dataset.mode)}catch{}mode=b.dataset.mode;go()})}</script>
+<script>{const b=document.getElementById('dn'),go=()=>b.setAttribute('aria-pressed',pal()=='ghame');go();setInterval(go,6e4);
+b.onclick=()=>{mode=document.documentElement.dataset.pal=='ghame'?'beton':'ghame';try{localStorage.setItem('mode',mode)}catch{}go()}}</script>
 </body></html>
