@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html lang="ka" data-pal="beton" data-tone="den"><head><meta charset="utf-8">
 <title>kalakshi.ge: ივენთები თბილისში, დღეს და შაბათ-კვირას</title>
+<script>let mode='';try{mode=localStorage.getItem('mode')||''}catch{}
+function pal(){const h=new Date().getHours(),p=mode=='ghame'||mode=='beton'?mode:h>=20||h<6?'ghame':'beton';document.documentElement.dataset.pal=p;return p}pal()</script>
 <meta name="description" content="გაიგე, რა ხდება ქალაქში. კონცერტები, კლუბები, ჯაზი, თეატრი, საბავშვო ივენთები და გამოფენები თბილისში: დრო, ადგილი, ფასი და ლინკი ერთ კალენდარში.">
-<link rel="canonical" href="https://kalakshi.ge/"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://kalakshi.ge/"><link rel="alternate" hreflang="ka" href="https://kalakshi.ge/"><link rel="alternate" hreflang="en" href="https://kalakshi.ge/en/"><link rel="alternate" hreflang="x-default" href="https://kalakshi.ge/"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website"><meta property="og:locale" content="ka_GE"><meta property="og:site_name" content="kalakshi.ge"><meta property="og:url" content="https://kalakshi.ge/">
 <meta property="og:title" content="kalakshi.ge: ივენთები თბილისში, დღეს და შაბათ-კვირას"><meta property="og:description" content="გაიგე, რა ხდება ქალაქში. კონცერტები, კლუბები, ჯაზი, თეატრი, საბავშვო ივენთები და გამოფენები თბილისში: დრო, ადგილი, ფასი და ლინკი ერთ კალენდარში."><meta property="og:image" content="https://kalakshi.ge/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -41,7 +43,7 @@ a{color:inherit}button,input{font:inherit;color:inherit}button{cursor:pointer}
 @keyframes d{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
 @media(max-width:560px){.hero .in{grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:4px}.hero .l{padding-block:22px 18px}.hero svg{height:auto}.hero h1{font-size:12vw}#say{font-size:13px;padding:7px 9px;margin-top:0;border-radius:14px}}
 </style>
-<header class="hero"><button id="dn" type="button"></button><div class="in"><div class="l"><h1 class="logo" translate="no">kalakshi<span>.ge</span></h1>
+<header class="hero"><div class="in top"><div class="sw" role="group" aria-label="ფერების რეჟიმი"><button type="button" data-mode="beton"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.500"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>დღე</button><button type="button" data-mode="ghame"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg>ღამე</button></div><nav class="sw" aria-label="Language"><a href="/" lang="ka" hreflang="ka" aria-label="ქართული" aria-current="true">ქარ</a><a href="/en/" lang="en" hreflang="en" aria-label="English">ENG</a></nav></div><div class="in"><div class="l"><h1 class="logo" translate="no">kalakshi<span>.ge</span></h1>
 <p class="sl">გაიგე, რა ხდება ქალაქში.</p>
 <p>თბილისის ივენთები ერთ კალენდარში. დღეში რამდენიმეს ჩვენ ვირჩევთ, დანარჩენს შენ.</p>
 <div class="acts"><button class="btn" id="plan">დამიგეგმე საღამო</button><button class="btn alt" id="rnd">ხინკალმა გადაწყვიტოს</button><a class="btn alt" href="#packs">მზა პაკეტები</a></div></div>
@@ -363,6 +365,8 @@ const E=[
 // ჩვენი არჩევანი: დღე -> [[სახელის დასაწყისი, რატომ ღირს]]
 const PICK={"2": [["Benefactor", "სამი DJ და უფასო შესვლა. ათამდე კოქტეილი 1+1-ია."], ["დანიელ ადიკაშვილის", "ჯერ კვარტეტი, მერე ჯემი. 20 ლარად უკეთესს ძნელად იპოვი."], ["ბექა გოჩიაშვილი", "ჯაზის პიანისტი და რეპერი ერთ სცენაზე. ასეთი რამ ყოველ კვირას არ ხდება."]], "3": [["მგზავრები", "კლუბის სცენა, არა სტადიონი. ახლოდან სხვანაირად ისმის."], ["Blue(s) Sunday", "ბლუზი კვირა საღამოს, 15 ლარიდან."], ["NixNoises", "დედაენა და ცოცხალი მუსიკა. მეტი ახსნა არ სჭირდება."]], "4": [["ბახი, შონბერგი", "ბახი და შონბერგი ერთ საღამოში. მათ შორის ორი საუკუნეა."], ["ბილ ევანსის", "ჩუმი მუსიკა ჩუმი ორშაბათისთვის."]], "5": [["Mariam Tskhadadze", "კვარტეტი და სტუმარი, Maria Nascimento."], ["ტანგოს ვორქშოპი", "ერთი საღამო, მერე ფეხს აღარავის დააბიჯებ. თითქმის."]], "6": [["Discovery", "Daft Punk აღარ უკრავს. ესენი უკრავენ."], ["ნიკა გაბაძის", "შობის ღამე ჯაზკლუბში, ხალხმრავლობის გარეშე რომ გინდა."], ["საქართველოს ხმები", "საშობაო საღამო გაბრიაძის სივრცეში."]], "7": [["უცნობი", "საშობაო კონცერტი მთაწმინდაზე."], ["Chet Baker", "ჩეტ ბეიკერი შობა საღამოს. ზუსტად ის ტემპი."], ["საშობაო კონცერტი", "კახიძის ცენტრი, 19:30. ოჯახთან ერთადაც წახვალ."]], "8": [["TAVBRU", "სადებიუტო ლაივი. მერე იტყვი, თავიდანვე ვიცნობდიო."], ["SKAVERS", "20 ლარიდან, Philosof-ში."]], "9": [["The Natural Born Lovers", "ბლუზი ლუდსახარშში. ლოგიკურია."], ["გია რაქვიაშვილის", "შაბათი, კვარტეტი, ათი საათი."]], "10": [["PROVOKE(D)", "ეს გამოფენა 15 იანვარს იხურება. მერე ინანებ."]], "13": [["მაია ბარათაშვილი", "ძველით ახალი წელი, ფოიერვერკის გარეშე."]], "15": [["ბუკი და ნაღარა", "ირაკლი ჩარკვიანის ლექსები ახალ მუსიკაში."], ["ნათია თოდუა", "ხმა, რომელსაც დარბაზი სჭირდება."]], "16": [["ვივალდი", "ოთხი სეზონი ერთ საღამოში, სანთლებთან."], ["ტარიელ სუარი", "გერმანელი რომანტიკოსები სასტუმრო ქისში."]], "23": [["საბჭოთა ბუნკერის", "ნამდვილი ბუნკერი ქალაქის ქვეშ. ერთი საათი."]], "24": [["რახმანინოვი", "ლუთერული ეკლესია და რახმანინოვი. აკუსტიკას ენდე."], ["ხატვის ვორქშოპი", "ნახატი სახლში მიგაქვს, კარგი იქნება თუ არა."]], "30": [["ჰანს ციმერი", "კინო ეკრანის გარეშე."]], "37": [["ბეჭდების მბრძანებლის", "შუახმელეთი ეროვნულ ბიბლიოთეკაში."]], "45": [["რომანტიკული ვალსები", "14 თებერვალი. გეგმა უკვე გაქვს."]], "58": [["ეინაუდი", "ერთი კომპოზიტორი და ბევრი სანთელი."]]};
 for(const d in PICK)for(const[t,w]of PICK[d]){const e=E.find(x=>x.d==d&&x.ti.startsWith(t));if(e)e.w=w;else console.error('pick',d,t)}
+const TR={};const tr=x=>TR[x]||x;
+for(const e of E){e.gv=e.v;e.z=e.v.startsWith('ცეხი');e.s=e.ti+' '+e.v;e.ti=tr(e.ti);e.v=tr(e.v);e.n=tr(e.n);e.w=tr(e.w);e.s=(e.s+' '+e.ti+' '+e.v).toLowerCase()}
 const SP=[['ჭამა',[['სტამბა','კოსტავას 14','+995 32 202 19 99'],['ლოლიტა','ჩოველიძის 7','+995 32 202 02 99'],['თბილისური ეზო','ზალდასტანიშვილის 24','+995 555 06 57 57'],['ისტორია','აბანოს 31','+995 599 80 08 00']]],
 ['აბანოები',[['ჭრელი აბანო','აბანოს 2','+995 32 293 00 93'],['მეფე ერეკლეს აბანო','აბანოს 2','+995 32 293 00 93'],['გულოს აბანო','გრიშაშვილის ქუჩა','+995 599 58 81 22']]],
 ['სპა და აუზი',[['Anne Semonin Spa','რადისონ ივერია, მე-18 სართული','+995 32 240 22 01'],['Paragraph Freedom Square','გუდიაშვილის 2','+995 32 244 88 88'],['Paragraph Tabori','ნადიკვარი','+995 32 200 99 00']]]];
@@ -435,10 +439,10 @@ const isNew=e=>!!seen&&!seen.includes(e.id);
 try{localStorage.setItem('seen',JSON.stringify(E.map(e=>e.id)))}catch{}
 const map=(n,a)=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(n+' '+(a||'')+' Tbilisi');
 const price=e=>e.sold?'გაყიდულია':e.p===0?'უფასო':e.p==null?'ფასი ლინკზე':e.p+' ₾'+(e.f?'-დან':'');
-const ok=e=>(S.v=='all'||(S.v=='adult'?!e.k.includes('kids'):S.v=='cheap'?e.p!=null&&e.p<=30&&!e.sold:S.v=='fav'?fav.includes(e.id):S.v=='pick'?!!e.w:S.v=='zeche'?e.v.startsWith('ცეხი'):e.k.includes(S.v)))&&(!S.q||(e.ti+' '+e.v).toLowerCase().includes(S.q.toLowerCase()));
+const ok=e=>(S.v=='all'||(S.v=='adult'?!e.k.includes('kids'):S.v=='cheap'?e.p!=null&&e.p<=30&&!e.sold:S.v=='fav'?fav.includes(e.id):S.v=='pick'?!!e.w:S.v=='zeche'?e.z:e.k.includes(S.v)))&&(!S.q||e.s.includes(S.q.toLowerCase()));
 const byT=(a,b)=>(a.t||'23:58').localeCompare(b.t||'23:58');
 const on=d=>E.filter(e=>!run(e)&&e.d==d&&ok(e)).sort(byT);
-const row=e=>{const f=fav.includes(e.id);return `<article class="e ${e.sold?'sold':''}"><time>${run(e)?rng(e):e.t||(part(e)=='x'?'ღამე':'ნახე')}</time><div class="t"><b>${esc(e.ti)}</b>${e.w?`<p class="why">${esc(e.w)}</p>`:''}${e.n?`<p>${esc(e.n)}</p>`:''}<span class="tag ${e.k[0]}-c">${K[e.k[0]]}</span>${isNew(e)?'<span class="nw">ახალი</span>':''}${can(e)?stars(e.id,e.ti):''}</div><div class="v vv"><a href="${map(e.v)}" target="_blank" rel="noopener">${esc(e.v)}</a>${gr(e.v)}</div><span class="p ${e.p===0?'free':''}">${price(e)}</span><span class="hc"><button class="h" data-f="${esc(e.id)}" aria-pressed="${f}" aria-label="ჩემს სიაში: ${esc(e.ti)}"><svg viewBox="0 0 24 24"><path d="M12 20.500C5 15.600 2.500 12 2.500 8.400A5 5 0 0 1 12 6a5 5 0 0 1 9.500 2.400c0 3.600-2.500 7.200-9.500 12.100z"/></svg></button><span class="hn" data-c="${esc(e.id)}"></span></span><a class="go" href="${esc(e.u)}" target="_blank" rel="noopener">${/tkt|biletebi/.test(e.u)&&!e.sold?'ბილეთი':'დეტალები'}</a></article>`};
+const row=e=>{const f=fav.includes(e.id);return `<article class="e ${e.sold?'sold':''}"><time>${run(e)?rng(e):e.t||(part(e)=='x'?'ღამე':'ნახე')}</time><div class="t"><b>${esc(e.ti)}</b>${e.w?`<p class="why">${esc(e.w)}</p>`:''}${e.n?`<p>${esc(e.n)}</p>`:''}<span class="tag ${e.k[0]}-c">${K[e.k[0]]}</span>${isNew(e)?'<span class="nw">ახალი</span>':''}${can(e)?stars(e.id,e.ti):''}</div><div class="v vv"><a href="${map(e.gv)}" target="_blank" rel="noopener">${esc(e.v)}</a>${gr(e.gv)}</div><span class="p ${e.p===0?'free':''}">${price(e)}</span><span class="hc"><button class="h" data-f="${esc(e.id)}" aria-pressed="${f}" aria-label="ჩემს სიაში: ${esc(e.ti)}"><svg viewBox="0 0 24 24"><path d="M12 20.500C5 15.600 2.500 12 2.500 8.400A5 5 0 0 1 12 6a5 5 0 0 1 9.500 2.400c0 3.600-2.500 7.200-9.500 12.100z"/></svg></button><span class="hn" data-c="${esc(e.id)}"></span></span><a class="go" href="${esc(e.u)}" target="_blank" rel="noopener">${/tkt|biletebi/.test(e.u)&&!e.sold?'ბილეთი':'დეტალები'}</a></article>`};
 const can=e=>{const td=today();if(e.d<td)return true;if(e.d>td)return false;if(run(e)||!e.t)return true;const n=new Date(Date.now()+144e5);return e.t<=String(n.getUTCHours()).padStart(2,'0')+':'+String(n.getUTCMinutes()).padStart(2,'0')};
 const stars=(id,n)=>`<div class="st" data-r="${esc(id)}"><div>${[1,2,3,4,5].map(i=>`<button data-n="${i}" aria-label="${esc(n)}: ${i} ვარსკვლავი">★</button>`).join('')}</div><span></span></div>`;
 const grp=(h,s,l)=>l.length?`<h3>${h} <small>${s}</small></h3>${l.map(row).join('')}`:'';
@@ -500,14 +504,14 @@ const ch=(k,v,l)=>`<button class="chip" data-k="${k}" data-x="${v}" aria-pressed
 $('qs').innerHTML=Q.filter(q=>!(q[0]=='mood'&&P.who=='kid')).map(([k,t,o])=>`<fieldset><legend>${t}</legend><div class="o">${o.map(([v,l])=>ch(k,v,l)).join('')}</div></fieldset>`).join('')+`<fieldset><legend>როდის?</legend><div class="o">${ds.map(d=>ch('day',d,(d==td?'დღეს':d==td+1?'ხვალ':WD[wd(d)])+', '+dm(d))).join('')}</div></fieldset>`;
 const c=cand();PL=null;
 if(!c.length){$('res').innerHTML='<p><b>ამ პირობებით მხოლოდ დივანია თავისუფალი.</b><br>ბიუჯეტს მოუმატე ან სხვა დღე სცადე.</p>';return}
-const e=c[P.i%c.length],T=mins(e.t),F=SP[0][1],f=F[(e.d+P.i)%F.length],eat=P.bud<=30?['ივახშმე სახლში','დედის კატლეტი უფასოა და ხუთვარსკვლავიანიც.']:[f[0],f[1]+', '+f[2]+'. წინასწარ დარეკე.'],st=[];
+const e=c[P.i%c.length],T=mins(e.t),F=SP[0][1],f=F[(e.d+P.i)%F.length],eat=P.bud<=30?['ივახშმე სახლში','დედის კატლეტი უფასოა და ხუთვარსკვლავიანიც.']:[tr(f[0]),tr(f[1])+', '+f[2]+'. წინასწარ დარეკე.'],st=[];
 const evs=[e.t,e.ti,e.v+', '+price(e)+(e.n?'. '+e.n:''),e.u];
 if(P.who=='kid'){st.push(evs,['მერე','ტკბილი რამე ახლოს','მოლაპარაკება უკვე წაგებული გაქვს.'])}
 else if(T>=1170){st.push([hm(Math.max(1080,T-135)),...eat],evs);
 const n=E.find(x=>x!=e&&!run(x)&&!x.sold&&x.d==e.d&&x.t&&mins(x.t)>=T+90&&!x.k.includes('kids')&&x.p!=null&&(P.bud==999||x.p<=P.bud)&&(P.mood!='calm'));
 if(n)st.push([n.t,'თუ კიდევ გინდათ: '+n.ti,n.v+', '+price(n),n.u])}
 else st.push(evs,['მერე',...eat]);
-if(P.who!='kid'&&(T>=1380||st.some(x=>/^2[23]:/.test(x[0])&&x[3]))){const LL=LATE.filter(x=>x[0]!='ცეხი'&&x[3]!='02:00-მდე'&&([5,6].includes(wd(e.d))||!x[3].startsWith('პარ'))),q=LL[(e.d+P.i)%LL.length];st.push(['მერე','მოგშივდათ? '+q[0],q[1]+'. '+q[3]+'. '+q[2]])}
+if(P.who!='kid'&&(T>=1380||st.some(x=>/^2[23]:/.test(x[0])&&x[3]))){const LL=LATE.filter(x=>x[0]!='ცეხი'&&x[3]!='02:00-მდე'&&([5,6].includes(wd(e.d))||!x[3].startsWith('პარ'))),q=LL[(e.d+P.i)%LL.length];st.push(['მერე','მოგშივდათ? '+tr(q[0]),tr(q[1])+'. '+tr(q[3])+'. '+q[2]])}
 const N=P.who=='me'||P.who=='fr'?1:2;
 const sum=e.p===0?'შესვლა უფასოა. საბაბი აღარ გაქვს.':'ბილეთი '+(N==2?(P.who=='kid'?'ორზე (შენ და ბავშვი) ':'ორზე ')+e.p*2:'თითო კაცზე '+e.p)+' ₾'+(e.f?'-დან':'');
 PL=lab(e.d)+'\n'+st.map(x=>x[0]+' '+x[1]+(x[3]?' ('+x[2].split(',')[0]+') '+x[3]:'')).join('\n')+'\n'+sum;
@@ -526,10 +530,10 @@ const SAY=['ვინც ხინკალს ჩანგლით ჭამ�
 $('kb').onclick=()=>{$('say').textContent=SAY[si++%SAY.length];boom($('kb'));if(!matchMedia('(prefers-reduced-motion:reduce)').matches)$('kb').firstElementChild.animate([{transform:'none'},{transform:'translateY(-22px) rotate(-9deg) scale(1.05)'},{transform:'rotate(7deg)'},{transform:'none'}],{duration:480,easing:'ease-out'})};
 const goM=n=>{S.m+=n;const a=first(S.m),z=first(S.m+1)-1,td=today(),c=E.filter(e=>e.d>=Math.max(a,td)&&e.d<=z).map(e=>e.d);S.day=c.length?Math.min(...c):a;S.p='all';S.q='';$('q').value='';if(S.v=='fav')S.v='all';draw()};
 $('prev').onclick=()=>goM(-1);$('next').onclick=()=>goM(1);
-$('pk').innerHTML=PK.map(([n,d,l],i)=>`<article class="pk"><h3>${n}</h3><p>${d}</p><ol>${l.map(([a,w,g],j)=>`<li><i>${PS[j]}</i><div><a href="${gm(a,g)}" target="_blank" rel="noopener">${esc(a)}</a> ${gr(g)}<p>${w}</p></div></li>`).join('')}</ol><div class="acts"><button class="btn" data-pk="${i}">ჩააგდე ჩატში</button></div></article>`).join('');
-$('pk').addEventListener('click',ev=>{const b=ev.target.closest('[data-pk]');if(!b)return;const[n,,l]=PK[b.dataset.pk],t=n+'\n'+l.map(([a,w],j)=>PS[j]+': '+a+', '+w).join('\n');const no=()=>toast('ვერ დაკოპირდა. სქრინი გადაუღე.');try{navigator.clipboard.writeText(t).then(()=>{toast('დაკოპირდა. ახლა ვინმე დაითანხმე.');boom(b)},no)}catch{no()}});
-$('late').innerHTML=LATE.map(([n,a,p,t,w,g])=>`<article class="lt"><strong>${t}</strong><b>${esc(n)}</b><div>${gr(g)}</div><p>${w}</p><p>${a}</p>${stars('pl-'+n,n)}<div class="ln"><a href="tel:${p.replace(/ /g,'')}">${p}</a><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(n+' Tbilisi')}&query_place_id=${g}" target="_blank" rel="noopener">რუკა</a>${n=='ცეხი'?'<a href="https://www.instagram.com/zeche.tbilisi/" target="_blank" rel="noopener">აფიშა</a>':''}</div></article>`).join('');
-$('spots').innerHTML=SP.map(([h,l])=>`<div><h3>${h}</h3><ul>${l.map(([n,a,p])=>`<li><b>${n}</b>${a} ${gr(n)}${stars('pl-'+n,n)}<a href="tel:${p.replace(/ /g,'')}">${p}</a><a href="${map(n,a)}" target="_blank" rel="noopener">რუკა</a></li>`).join('')}</ul></div>`).join('');
+$('pk').innerHTML=PK.map(([n,d,l],i)=>`<article class="pk"><h3>${tr(n)}</h3><p>${tr(d)}</p><ol>${l.map(([a,w,g],j)=>`<li><i>${PS[j]}</i><div><a href="${gm(a,g)}" target="_blank" rel="noopener">${esc(tr(a))}</a> ${gr(g)}<p>${tr(w)}</p></div></li>`).join('')}</ol><div class="acts"><button class="btn" data-pk="${i}">ჩააგდე ჩატში</button></div></article>`).join('');
+$('pk').addEventListener('click',ev=>{const b=ev.target.closest('[data-pk]');if(!b)return;const[n,,l]=PK[b.dataset.pk],t=tr(n)+'\n'+l.map(([a,w],j)=>PS[j]+': '+tr(a)+', '+tr(w)).join('\n');const no=()=>toast('ვერ დაკოპირდა. სქრინი გადაუღე.');try{navigator.clipboard.writeText(t).then(()=>{toast('დაკოპირდა. ახლა ვინმე დაითანხმე.');boom(b)},no)}catch{no()}});
+$('late').innerHTML=LATE.map(([n,a,p,t,w,g])=>`<article class="lt"><strong>${tr(t)}</strong><b>${esc(tr(n))}</b><div>${gr(g)}</div><p>${tr(w)}</p><p>${tr(a)}</p>${stars('pl-'+n,tr(n))}<div class="ln"><a href="tel:${p.replace(/ /g,'')}">${p}</a><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(n+' Tbilisi')}&query_place_id=${g}" target="_blank" rel="noopener">რუკა</a>${n=='ცეხი'?'<a href="https://www.instagram.com/zeche.tbilisi/" target="_blank" rel="noopener">აფიშა</a>':''}</div></article>`).join('');
+$('spots').innerHTML=SP.map(([h,l])=>`<div><h3>${tr(h)}</h3><ul>${l.map(([n,a,p])=>`<li><b>${tr(n)}</b>${tr(a)} ${gr(n)}${stars('pl-'+n,tr(n))}<a href="tel:${p.replace(/ /g,'')}">${p}</a><a href="${map(n,a)}" target="_blank" rel="noopener">რუკა</a></li>`).join('')}</ul></div>`).join('');
 const start=d=>{S.day=Math.max(2,today());S.m=Math.min(mo(S.day),Math.max(...E.map(e=>mo(e.d))));if(d&&d.S){S={...S,...d.S};if(!Number.isInteger(d.S.m))S.m=mo(S.day);P={...P,...d.P};$('q').value=S.q}draw();tonight();if(d&&d.o)openP()};
 const H=window.claude?.hot;H?.snapshot?.(()=>({S,P,o:$('pd').open}));H?.ready?H.ready(start):start(H?.data);connect().catch(()=>{});
 }
@@ -549,10 +553,15 @@ html[data-pal=ghame] .d em:not(.dance-c):not(.jazz-c){color:var(--ink)}html[data
 @media(max-width:560px){.hero .logo{font-size:11.6vw}.logo span{border-width:2px}}
 </style>
 <style>
-#dn{position:absolute;right:max(16px,4vw);top:14px;z-index:2;width:44px;height:44px;padding:0;border:3px solid var(--ink);border-radius:50%;background:var(--card);color:var(--ink);font-size:20px;line-height:1}
+.hero .top{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;padding-top:14px}
+.sw{display:flex;border:3px solid var(--ink);border-radius:99px;background:var(--card);overflow:hidden}
+.sw :is(button,a){display:flex;align-items:center;gap:7px;min-height:44px;padding:0 15px;border:0;background:none;color:var(--ink);font-size:15px;font-weight:800;text-decoration:none}
+.sw svg,.hero .sw svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.sw :is([aria-pressed=true],[aria-current=true]){background:var(--ink);color:#fff}html[data-pal=ghame] .sw{border-color:var(--card)}
+.sw :focus-visible{outline-offset:-5px;outline-color:var(--sun)}
+@media(max-width:560px){.hero .top{justify-content:space-between}.sw :is(button,a){padding:0 13px}}
 html[data-pal=ghame] .hero .logo span{border-color:var(--sun)}
 </style>
-<script>{const R=document.documentElement,b=document.getElementById('dn');let m='';try{m=sessionStorage.getItem('mode')||''}catch{}
-const go=()=>{const h=new Date().getHours();R.dataset.pal=m||(h>=20||h<6?'ghame':'beton');const n=R.dataset.pal=='ghame';b.textContent=n?'☀':'☾';b.setAttribute('aria-label',n?'დღის ფერები':'ღამის ფერები');b.title=b.getAttribute('aria-label')};go();setInterval(go,6e4);
-b.onclick=()=>{m=R.dataset.pal=='ghame'?'beton':'ghame';try{sessionStorage.setItem('mode',m)}catch{}go()}}</script>
+<script>{const B=[...document.querySelectorAll('[data-mode]')],go=()=>{const p=pal();B.forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode==p))};go();setInterval(go,6e4);
+B.forEach(b=>b.onclick=()=>{try{localStorage.setItem('mode',b.dataset.mode)}catch{}mode=b.dataset.mode;go()})}</script>
 </body></html>
