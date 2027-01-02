@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:marili-teatri-sakhelosno-42-21@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270121T160000Z
+DTEND:20270121T180000Z
+SUMMARY:მარილი
+LOCATION:თეატრი სახელოსნო 42\, თბილისი
+URL:https://kalakshi.ge/e/marili-teatri-sakhelosno-42/
+END:VEVENT
+END:VCALENDAR

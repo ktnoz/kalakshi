@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:kinomusikis-shedevrebi-konservatoria-30@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270130T163000Z
+DTEND:20270130T183000Z
+SUMMARY:Masterpieces of Film Music
+LOCATION:Conservatoire\, Tbilisi
+URL:https://kalakshi.ge/en/e/kinomusikis-shedevrebi-konservatoria/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:shekhvedra-zurab-ramazashviltan-azrovnebis-akademia-27@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270127T160000Z
+DTEND:20270127T180000Z
+SUMMARY:Meeting with Zurab Ramazashvili (in Georgian)
+LOCATION:Academy of Thinking\, Tbilisi
+URL:https://kalakshi.ge/en/e/shekhvedra-zurab-ramazashviltan-azrovnebis-akademia/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:ramona-gabriadzis-teatri-13@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270113T150000Z
+DTEND:20270113T170000Z
+SUMMARY:რამონა
+LOCATION:გაბრიაძის თეატრი\, თბილისი
+URL:https://kalakshi.ge/e/ramona-gabriadzis-teatri/
+END:VEVENT
+END:VCALENDAR

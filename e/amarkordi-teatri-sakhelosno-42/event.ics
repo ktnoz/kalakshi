@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:amarkordi-teatri-sakhelosno-42-14@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270114T160000Z
+DTEND:20270114T180000Z
+SUMMARY:ამარკორდი
+LOCATION:თეატრი სახელოსნო 42\, თბილისი
+URL:https://kalakshi.ge/e/amarkordi-teatri-sakhelosno-42/
+END:VEVENT
+END:VCALENDAR

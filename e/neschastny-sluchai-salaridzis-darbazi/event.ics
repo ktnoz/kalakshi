@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:neschastny-sluchai-salaridzis-darbazi-12@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270112T160000Z
+DTEND:20270112T180000Z
+SUMMARY:Neschastny Sluchai
+LOCATION:სალარიძის დარბაზი\, ბელიაშვილის 68\, თბილისი
+URL:https://kalakshi.ge/e/neschastny-sluchai-salaridzis-darbazi/
+END:VEVENT
+END:VCALENDAR

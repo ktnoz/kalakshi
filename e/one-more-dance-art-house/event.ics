@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:one-more-dance-art-house-15@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270115T180000Z
+DTEND:20270115T200000Z
+SUMMARY:One More Dance
+LOCATION:Art House\, თბილისი
+URL:https://kalakshi.ge/e/one-more-dance-art-house/
+END:VEVENT
+END:VCALENDAR

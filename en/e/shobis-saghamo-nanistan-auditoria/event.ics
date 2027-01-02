@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:shobis-saghamo-nanistan-auditoria-6@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270106T170000Z
+DTEND:20270106T190000Z
+SUMMARY:Christmas Evening with Nani
+LOCATION:Auditoria\, Tbilisi
+URL:https://kalakshi.ge/en/e/shobis-saghamo-nanistan-auditoria/
+END:VEVENT
+END:VCALENDAR

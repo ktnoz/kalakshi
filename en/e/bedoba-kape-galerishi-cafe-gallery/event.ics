@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:bedoba-kape-galerishi-cafe-gallery-2@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T160000Z
+DTEND:20270102T180000Z
+SUMMARY:Bedoba at Cafe Gallery
+LOCATION:Cafe Gallery\, Tbilisi
+URL:https://kalakshi.ge/en/e/bedoba-kape-galerishi-cafe-gallery/
+END:VEVENT
+END:VCALENDAR

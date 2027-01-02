@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:ursa-major-choir-christmas-concert-tsm-petresa-da-pavles-tadzari-10@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270110T150000Z
+DTEND:20270110T170000Z
+SUMMARY:Ursa Major Choir: Christmas Concert
+LOCATION:წმ. პეტრესა და პავლეს ტაძარი\, თბილისი
+URL:https://kalakshi.ge/e/ursa-major-choir-christmas-concert-tsm-petresa-da-pavles-tadzari/
+END:VEVENT
+END:VCALENDAR

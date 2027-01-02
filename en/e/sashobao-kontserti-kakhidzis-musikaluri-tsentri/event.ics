@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:sashobao-kontserti-kakhidzis-musikaluri-tsentri-7@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270107T153000Z
+DTEND:20270107T173000Z
+SUMMARY:Christmas Concert
+LOCATION:Kakhidze Music Center\, Tbilisi
+URL:https://kalakshi.ge/en/e/sashobao-kontserti-kakhidzis-musikaluri-tsentri/
+END:VEVENT
+END:VCALENDAR

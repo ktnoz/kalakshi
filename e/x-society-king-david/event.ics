@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:x-society-king-david-8@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270108T190000Z
+DTEND:20270108T210000Z
+SUMMARY:X Society
+LOCATION:King David\, თბილისი
+URL:https://kalakshi.ge/e/x-society-king-david/
+END:VEVENT
+END:VCALENDAR

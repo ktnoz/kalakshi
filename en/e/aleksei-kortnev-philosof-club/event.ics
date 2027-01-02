@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:aleksei-kortnev-philosof-club-13@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Aleksei Kortnev
+LOCATION:Philosof Club\, Tbilisi
+URL:https://kalakshi.ge/en/e/aleksei-kortnev-philosof-club/
+END:VEVENT
+END:VCALENDAR

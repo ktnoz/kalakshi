@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:reincarnation-orchestra-sportis-sasakhle-45@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270214T160000Z
+DTEND:20270214T180000Z
+SUMMARY:Reincarnation Orchestra
+LOCATION:Sports Palace\, Tbilisi
+URL:https://kalakshi.ge/en/e/reincarnation-orchestra-sportis-sasakhle/
+END:VEVENT
+END:VCALENDAR

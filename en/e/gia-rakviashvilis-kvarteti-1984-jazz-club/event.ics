@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:gia-rakviashvilis-kvarteti-1984-jazz-club-9@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270109T180000Z
+DTEND:20270109T200000Z
+SUMMARY:Gia Rakviashvili Quartet
+LOCATION:1984 Jazz Club\, Tbilisi
+URL:https://kalakshi.ge/en/e/gia-rakviashvilis-kvarteti-1984-jazz-club/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:distorment-pestivali-vol-2-junkyard-43@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270212T150000Z
+DTEND:20270212T170000Z
+SUMMARY:დისთორმენთ ფესტივალი Vol. 2
+LOCATION:Junkyard\, თბილისი
+URL:https://kalakshi.ge/e/distorment-pestivali-vol-2-junkyard/
+END:VEVENT
+END:VCALENDAR

@@ -1,10 +1,10 @@
 // index.html-ის ივენთების სიიდან აწყობს გვერდებს Google-ისთვის: თითო ივენთი, თითო ადგილი, კატეგორიები, sitemap.
 // გაშვება: node tools/seo.mjs   (ივენთების სიის ყოველი განახლების შემდეგ)
-import fs from 'node:fs';import vm from 'node:vm';
+import fs from 'node:fs';import {dirname} from 'node:path';import vm from 'node:vm';
 const SITE='https://kalakshi.ge',ROOT=new URL('../',import.meta.url).pathname,rd=f=>fs.readFileSync(ROOT+f,'utf8');
 const SRC={ka:'index.html',en:'en/index.html'};
 function data(f){const s=rd(f),a=s.indexOf("const T='https://tkt.ge"),b=s.indexOf('const SP=',a);if(a<0||b<0)throw Error(f+': ივენთების სია ვერ ვიპოვე');
-return JSON.parse(vm.runInNewContext(s.slice(a,b)+';JSON.stringify(E)',{console},{timeout:5000}))}
+return JSON.parse(vm.runInNewContext(s.slice(a,b)+';JSON.stringify(E.map(e=>({...e,hn:e.h>=0?HD[e.h]:""})))',{console},{timeout:5000}))}
 const D={ka:data(SRC.ka),en:data(SRC.en)};
 if(D.ka.length<10||D.ka.length!=D.en.length)throw Error('სია ცარიელია ან ქართული და ინგლისური არ ემთხვევა');
 const now=new Date(process.env.NOW||Date.now()+144e5),TD=Math.floor((now-Date.UTC(2027,0,1))/864e5)+1;
@@ -18,7 +18,7 @@ const GP={concerts:['live','jazz','class','geo'],jazz:['jazz'],clubs:['dance'],t
 const L={
 ka:{pre:'/',html:'ka',loc:'ka_GE',home:'მთავარი',mn:'იანვარი,თებერვალი,მარტი,აპრილი,მაისი,ივნისი,ივლისი,აგვისტო,სექტემბერი,ოქტომბერი,ნოემბერი,დეკემბერი'.split(','),wl:'კვირა,ორშაბათი,სამშაბათი,ოთხშაბათი,ხუთშაბათი,პარასკევი,შაბათი'.split(','),
 K:{kids:'საბავშვო',dance:'ცეკვა',live:'ლაივი',jazz:'ჯაზი',class:'კლასიკა',geo:'ქართული',art:'გამოფენა',work:'ვორქშოპი',thea:'თეატრი',stand:'სტენდაპი',sport:'სპორტი'},
-city:'თბილისი',rust:'რუსთავი',when:'როდის',where:'სად',pr:'ფასი',free:'უფასო',sold:'გაყიდულია',ask:'ფასი ბილეთის გვერდზე ნახე',from:'-დან',tick:'ბილეთი',det:'დეტალები',map:'რუკაზე ნახვა',cal:'კალენდარში ჩამატება',share:'მეგობარს გაუგზავნე',cop:'ლინკი დაკოპირდა',over:'ეს ივენთი უკვე ჩაიარა.',more:'კიდევ',evs:'ივენთი',note:'დრო და ფასი იცვლება, ამიტომ ყიდვამდე ბილეთის გვერდს გადახედე.',all:'მთელი კალენდარი',same:'მსგავსი ივენთები',at:'ამავე ადგილას',other:'English',nav:'კიდევ ნახე',vt:v=>`${v}: აფიშა და ბილეთები, თბილისი`,vd:(v,n)=>`${v}, თბილისი: უახლოესი ივენთები, თარიღები, ფასები და ბილეთების ლინკები.`,vh:v=>`${v}: რა ხდება`,
+city:'თბილისი',rust:'რუსთავი',when:'როდის',where:'სად',pr:'ფასი',free:'უფასო',sold:'გაყიდულია',ask:'ფასი ბილეთის გვერდზე ნახე',from:'-დან',tick:'ბილეთი',det:'დეტალები',map:'რუკაზე ნახვა',cal:'ჩაამატე კალენდარში',ics:'Apple / Outlook კალენდარი',share:'გაუგზავნე მეგობარს',cop:'ლინკი დაკოპირდა',over:'ეს ივენთი უკვე ჩაიარა.',more:'კიდევ',evs:'ივენთი',note:'დრო და ფასი იცვლება, ამიტომ ყიდვამდე ბილეთის გვერდს გადახედე.',all:'მთელი კალენდარი',same:'მსგავსი ივენთები',at:'ამავე ადგილას',other:'English',nav:'კიდევ ნახე',vt:v=>`${v}: აფიშა და ბილეთები, თბილისი`,vd:(v,n)=>`${v}, თბილისი: უახლოესი ივენთები, თარიღები, ფასები და ბილეთების ლინკები.`,vh:v=>`${v}: რა ხდება`,
 none:'ახლა აქ ივენთი არ გვაქვს. მთელ კალენდარს გადახედე.',
 title:'ივენთები თბილისში დღეს და შაბათ-კვირას | kalakshi.ge',hh:'ივენთები თბილისში',
 C:{today:['დღეს','ივენთები თბილისში დღეს, {d}','რა ხდება დღეს თბილისში, {d}: კონცერტები, კლუბები, თეატრი და საბავშვო ივენთები. დრო, ადგილი და ფასი.'],
@@ -33,7 +33,7 @@ exhibitions:['გამოფენები','გამოფენები �
 free:['უფასო','უფასო ივენთები თბილისში','უფასო ივენთები თბილისში: კონცერტები, წვეულებები და გამოფენები, სადაც ბილეთი არ გჭირდება.']}},
 en:{pre:'/en/',html:'en',loc:'en_US',home:'Home',mn:'January,February,March,April,May,June,July,August,September,October,November,December'.split(','),wl:'Sunday,Monday,Tuesday,Wednesday,Thursday,Friday,Saturday'.split(','),
 K:{kids:'Kids',dance:'Dance',live:'Live',jazz:'Jazz',class:'Classical',geo:'Georgian',art:'Exhibition',work:'Workshop',thea:'Theatre',stand:'Stand-up',sport:'Sport'},
-city:'Tbilisi',rust:'Rustavi',when:'When',where:'Where',pr:'Price',free:'Free',sold:'Sold out',ask:'See the ticket page',from:'',tick:'Tickets',det:'Details',map:'Open map',cal:'Add to calendar',share:'Send to a friend',cop:'Link copied',over:'This event is over.',more:'more',evs:'events',note:'Times and prices change, so check the ticket page before you pay.',all:'Full calendar',same:'Similar events',at:'At the same venue',other:'ქართული',nav:'See also',vt:v=>`${v}, Tbilisi: events and tickets`,vd:(v,n)=>`Upcoming events at ${v} in Tbilisi, with dates, prices and ticket links.`,vh:v=>`What’s on at ${v}`,
+city:'Tbilisi',rust:'Rustavi',when:'When',where:'Where',pr:'Price',free:'Free',sold:'Sold out',ask:'See the ticket page',from:'',tick:'Tickets',det:'Details',map:'Open map',cal:'Add to calendar',ics:'Apple / Outlook calendar',share:'Send to a friend',cop:'Link copied',over:'This event is over.',more:'more',evs:'events',note:'Times and prices change, so check the ticket page before you pay.',all:'Full calendar',same:'Similar events',at:'At the same venue',other:'ქართული',nav:'See also',vt:v=>`${v}, Tbilisi: events and tickets`,vd:(v,n)=>`Upcoming events at ${v} in Tbilisi, with dates, prices and ticket links.`,vh:v=>`What’s on at ${v}`,
 none:'Nothing listed here right now. Have a look at the full calendar.',
 title:'Events in Tbilisi today and this weekend | kalakshi.ge',hh:'Events in Tbilisi',
 C:{today:['Today','Events in Tbilisi today, {d}','What’s on in Tbilisi today, {d}: concerts, clubs, theatre and kids’ events, with times, venues and prices.'],
@@ -84,13 +84,17 @@ const pr=price(l,e),w=ev.map(x=>x.w).find(Boolean),when=day(l,e)+(e.t?', '+e.t:'
 const title=`${e.ti}, ${e.v}: ${e.to>e.d?day(l,e):dd(l,e.d)} | kalakshi.ge`,desc=`${e.ti}. ${when}, ${e.v}, ${A[city]}.${pr?' '+A.pr+': '+pr+'.':''}${w?' '+w:''}`;
 const ld=up.slice(0,15).map(x=>({'@context':'https://schema.org','@type':{thea:'TheaterEvent',live:'MusicEvent',jazz:'MusicEvent',class:'MusicEvent',dance:'DanceEvent',art:'ExhibitionEvent',stand:'ComedyEvent',kids:'ChildrensEvent'}[x.k[0]]||'Event',name:x.ti,description:desc,url,startDate:iso(x.d)+(x.t&&x.to==x.d?`T${x.t}:00+04:00`:''),...(x.to>x.d?{endDate:iso(x.to)}:{}),eventStatus:'https://schema.org/EventScheduled',eventAttendanceMode:'https://schema.org/OfflineEventAttendanceMode',image:[SITE+'/'+(l=='ka'?'og':'og-en')+'.png'],location:{'@type':'Place',name:x.v,address:{'@type':'PostalAddress',addressLocality:A[city],addressCountry:'GE'}},...(x.p!=null?{isAccessibleForFree:x.p===0,offers:{'@type':'Offer',price:x.p,priceCurrency:'GEL',url:x.u,availability:'https://schema.org/'+(x.sold?'SoldOut':'InStock')}}:{})}));
 const vp=VP[k0.v],gc=x=>{const s=iso(x.d).replace(/-/g,'');const q=x.t?(()=>{const a=new Date(`${iso(x.d)}T${x.t}:00+04:00`),z=t=>t.toISOString().replace(/[-:]|\.000/g,'');return z(a)+'/'+z(new Date(+a+72e5))})():s+'/'+iso(x.d+1).replace(/-/g,'');return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(x.ti)+'&dates='+q+'&location='+encodeURIComponent(x.v+', '+A[city])+'&details='+encodeURIComponent(url)};
+const mapF=k0.g&&k0.g[0]!=null?`<iframe class="mp" loading="lazy" title="${esc(e.v)}" src="https://www.openstreetmap.org/export/embed.html?bbox=${[k0.g[1]-.006,k0.g[0]-.003,k0.g[1]+.006,k0.g[0]+.003].map(x=>x.toFixed(4)).join('%2C')}&amp;layer=mapnik&amp;marker=${k0.g[0]}%2C${k0.g[1]}"></iframe>`:'';
+const cs=x=>String(x).replace(/[\\,;]/g,'\\$&').replace(/\n/g,' '),z=t=>t.toISOString().replace(/[-:]|\.000/g,''),ymd=d=>iso(d).replace(/-/g,'');
+const t0=e.t&&new Date(`${iso(e.d)}T${e.t}:00+04:00`);
+if(up.length)files.set((l=='ka'?'':'en/')+p+'/event.ics',['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//kalakshi.ge//events','BEGIN:VEVENT','UID:'+g.s+'-'+e.d+'@kalakshi.ge','DTSTAMP:'+ymd(TD)+'T000000Z',...(t0&&e.to==e.d?['DTSTART:'+z(t0),'DTEND:'+z(new Date(+t0+72e5))]:['DTSTART;VALUE=DATE:'+ymd(e.d),'DTEND;VALUE=DATE:'+ymd((e.to||e.d)+1)]),'SUMMARY:'+cs(e.ti),'LOCATION:'+cs(e.v+', '+A[city]),'URL:'+url,'END:VEVENT','END:VCALENDAR',''].join('\r\n'));
 const cat=Object.keys(GP).filter(c=>c!='jazz').find(c=>GP[c].includes(e.k[0])),catc=e.k[0]=='jazz'?'jazz':cat;
 const at=(vs[k0.v]||[]).filter(x=>x!=g),sim=all.filter(x=>x!=g&&!at.includes(x)&&D.ka[x.i[0]].k[0]==k0.k[0]&&near(l,x).length).sort((a,b)=>Math.abs(near(l,a)[0].d-e.d)-Math.abs(near(l,b)[0].d-e.d)).slice(0,6);
 const dates=up.length>1?`<ul class="ds">${up.map(x=>`<li><span>${day(l,x)}${x.t?', '+x.t:''}</span><span>${price(l,x)}</span><a href="${esc(x.u)}" target="_blank" rel="noopener">${/tkt|biletebi/.test(x.u)&&!x.sold?A.tick:A.det}</a></li>`).join('')}</ul>`:'';
 const atl=ul(l,at),siml=ul(l,sim);
 page(l,p,{title,desc,ld,noindex:!up.length,crumb:[...(catc?[[A.C[catc][0],SITE+A.pre+catc+'/']]:[]),[e.ti]],body:`<article class="card"><p class="tag">${catc?`<a href="${A.pre}${catc}/">${A.K[e.k[0]]}</a>`:A.K[e.k[0]]||''}</p><h1>${esc(e.ti)}</h1>${w?`<p class="why">${esc(w)}</p>`:''}${up.length?'':`<p class="over">${A.over}</p>`}
-<dl><dt>${A.when}</dt><dd>${when}${dates}</dd><dt>${A.where}</dt><dd>${vp?`<a href="${A.pre}${vp}/">${esc(e.v)}</a>`:esc(e.v)}, ${A[city]}</dd><dt>${A.pr}</dt><dd>${pr||A.ask}</dd></dl>${e.n?`<p>${esc(e.n)}</p>`:''}
-<div class="acts">${up.length?`<a class="btn" href="${esc(e.u)}" target="_blank" rel="noopener">${/tkt|biletebi/.test(e.u)&&!e.sold?A.tick:A.det}</a>${e.to==e.d?`<a class="btn alt" href="${esc(gc(e))}" target="_blank" rel="noopener">${A.cal}</a>`:''}`:''}<a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(k0.v+' Tbilisi').replace(/'/g,'%27')}" target="_blank" rel="noopener">${A.map}</a><button class="btn alt" id="sh" data-c="${A.cop}">${A.share}</button></div></article>
+<dl><dt>${A.when}</dt><dd>${when}${dates}</dd><dt>${A.where}</dt><dd>${vp?`<a href="${A.pre}${vp}/">${esc(e.v)}</a>`:esc(e.v)}, ${A[city]}${e.hn?`<br><small>${esc(e.hn)}</small>`:''}</dd><dt>${A.pr}</dt><dd>${pr||A.ask}</dd></dl>${e.n?`<p>${esc(e.n)}</p>`:''}
+<div class="acts">${up.length?`<a class="btn" href="${esc(e.u)}" target="_blank" rel="noopener">${/tkt|biletebi/.test(e.u)&&!e.sold?A.tick:A.det}</a>${e.to==e.d?`<a class="btn alt" href="${esc(gc(e))}" target="_blank" rel="noopener">${A.cal}</a>`:''}<a class="btn alt" href="event.ics">${A.ics}</a>`:''}<a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(k0.v+' Tbilisi').replace(/'/g,'%27')}" target="_blank" rel="noopener">${A.map}</a><button class="btn alt" id="sh" data-c="${A.cop}">${A.share}</button></div>${mapF}</article>
 <script>document.getElementById('sh').onclick=async e=>{const b=e.currentTarget,u=location.href.split(/[?#]/)[0];try{if(navigator.share)await navigator.share({title:document.title,url:u});else{await navigator.clipboard.writeText(u);b.textContent=b.dataset.c}}catch{}}</script>
 ${atl?`<section><h2>${A.at}</h2>${atl}</section>`:''}${siml?`<section><h2>${A.same}</h2>${siml}</section>`:''}`})}
 const list=(path,name,title,desc,h,html,until)=>page(l,path,{until,title:title+' | kalakshi.ge',desc,noindex:!html,crumb:[[name]],body:`<h1>${esc(h)}</h1><p class="lead">${esc(desc)}</p>${html||`<p>${A.none}</p>`}`});
@@ -104,7 +108,7 @@ else if(c=='date-night')f=e=>live(e)&&e.dt;else if(c=='free')f=e=>live(e)&&e.p==
 const x=s=>s.replace('{d}',ds);list(c,n,x(t),x(de),x(t),ul(l,all,f),un)}}
 // ძველი გვერდების გასუფთავება და ჩაწერა
 for(const b of['','en/'])for(const d of['e','venue',...Object.keys(L.ka.C)])fs.rmSync(ROOT+b+d,{recursive:true,force:true});
-for(const[f,s]of files){fs.mkdirSync(ROOT+f.replace(/\/index\.html$/,''),{recursive:true});fs.writeFileSync(ROOT+f,s)}
+for(const[f,s]of files){fs.mkdirSync(dirname(ROOT+f),{recursive:true});fs.writeFileSync(ROOT+f,s)}
 // მთავარი გვერდი: სათაური, WebSite მონაცემები და ლინკები
 for(const l of['ka','en']){const A=L[l];let s=rd(SRC[l]);
 s=s.replace(/\n?<!--SEO-HEAD-->[\s\S]*?<!--\/SEO-HEAD-->/g,'').replace(/\n?<!--SEO-LINKS-->[\s\S]*?<!--\/SEO-LINKS-->/g,'').replace(/<title>[^<]*<\/title>/,()=>`<title>${A.title}</title>`);

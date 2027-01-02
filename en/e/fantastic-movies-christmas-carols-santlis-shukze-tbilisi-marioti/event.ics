@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:fantastic-movies-christmas-carols-santlis-shukze-tbilisi-marioti-3@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270103T150000Z
+DTEND:20270103T170000Z
+SUMMARY:Fantastic Movies & Christmas Carols by Candlelight
+LOCATION:Tbilisi Marriott\, Tbilisi
+URL:https://kalakshi.ge/en/e/fantastic-movies-christmas-carols-santlis-shukze-tbilisi-marioti/
+END:VEVENT
+END:VCALENDAR

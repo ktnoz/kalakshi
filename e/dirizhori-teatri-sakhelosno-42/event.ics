@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:dirizhori-teatri-sakhelosno-42-8@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270108T160000Z
+DTEND:20270108T180000Z
+SUMMARY:დირიჟორი
+LOCATION:თეატრი სახელოსნო 42\, თბილისი
+URL:https://kalakshi.ge/e/dirizhori-teatri-sakhelosno-42/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:imkurnale-tamadastan-ertad-sachashnike-2@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T170000Z
+DTEND:20270102T190000Z
+SUMMARY:იმკურნალე თამადასთან ერთად
+LOCATION:საჭაშნიკე\, თბილისი
+URL:https://kalakshi.ge/e/imkurnale-tamadastan-ertad-sachashnike/
+END:VEVENT
+END:VCALENDAR

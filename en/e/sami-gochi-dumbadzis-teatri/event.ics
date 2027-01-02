@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:sami-gochi-dumbadzis-teatri-4@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270104T080000Z
+DTEND:20270104T100000Z
+SUMMARY:The Three Little Pigs
+LOCATION:Dumbadze Theatre\, Tbilisi
+URL:https://kalakshi.ge/en/e/sami-gochi-dumbadzis-teatri/
+END:VEVENT
+END:VCALENDAR

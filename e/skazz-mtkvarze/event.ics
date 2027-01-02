@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:skazz-mtkvarze-9@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270109T190000Z
+DTEND:20270109T210000Z
+SUMMARY:Skazz
+LOCATION:მტკვარზე\, თბილისი
+URL:https://kalakshi.ge/e/skazz-mtkvarze/
+END:VEVENT
+END:VCALENDAR

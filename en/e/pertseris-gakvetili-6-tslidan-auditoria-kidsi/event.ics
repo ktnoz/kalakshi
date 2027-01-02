@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:pertseris-gakvetili-6-tslidan-auditoria-kidsi-2@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T070000Z
+DTEND:20270102T090000Z
+SUMMARY:Painting class\, ages 6+
+LOCATION:Auditoria Kids\, Tbilisi
+URL:https://kalakshi.ge/en/e/pertseris-gakvetili-6-tslidan-auditoria-kidsi/
+END:VEVENT
+END:VCALENDAR

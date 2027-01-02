@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:natia-todua-akhlo-sishore-auditoria-15@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270115T160000Z
+DTEND:20270115T180000Z
+SUMMARY:Natia Todua: Close Distance
+LOCATION:Auditoria\, Tbilisi
+URL:https://kalakshi.ge/en/e/natia-todua-akhlo-sishore-auditoria/
+END:VEVENT
+END:VCALENDAR

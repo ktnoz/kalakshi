@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:dachi-da-arkani-tsameti-3@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270103T180000Z
+DTEND:20270103T200000Z
+SUMMARY:DACHI and ARKANI
+LOCATION:Tsameti\, Tbilisi
+URL:https://kalakshi.ge/en/e/dachi-da-arkani-tsameti/
+END:VEVENT
+END:VCALENDAR

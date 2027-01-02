@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:me-vkhedav-mzes-dumbadzis-teatri-12@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270112T150000Z
+DTEND:20270112T170000Z
+SUMMARY:მე ვხედავ მზეს
+LOCATION:დუმბაძის თეატრი\, თბილისი
+URL:https://kalakshi.ge/e/me-vkhedav-mzes-dumbadzis-teatri/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:mgzavrebi-academy-3@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270103T170000Z
+DTEND:20270103T190000Z
+SUMMARY:მგზავრები
+LOCATION:Academy\, თბილისი
+URL:https://kalakshi.ge/e/mgzavrebi-academy/
+END:VEVENT
+END:VCALENDAR

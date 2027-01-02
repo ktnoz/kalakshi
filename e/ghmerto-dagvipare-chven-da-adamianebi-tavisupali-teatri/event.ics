@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:ghmerto-dagvipare-chven-da-adamianebi-tavisupali-teatri-30@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270130T150000Z
+DTEND:20270130T170000Z
+SUMMARY:ღმერთო\, დაგვიფარე ჩვენ და ადამიანები
+LOCATION:თავისუფალი თეატრი\, თბილისი
+URL:https://kalakshi.ge/e/ghmerto-dagvipare-chven-da-adamianebi-tavisupali-teatri/
+END:VEVENT
+END:VCALENDAR

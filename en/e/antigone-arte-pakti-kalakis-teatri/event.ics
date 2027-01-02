@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:antigone-arte-pakti-kalakis-teatri-28@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270128T160000Z
+DTEND:20270128T180000Z
+SUMMARY:Antigone Arte-Fact
+LOCATION:City Theatre\, Tbilisi
+URL:https://kalakshi.ge/en/e/antigone-arte-pakti-kalakis-teatri/
+END:VEVENT
+END:VCALENDAR

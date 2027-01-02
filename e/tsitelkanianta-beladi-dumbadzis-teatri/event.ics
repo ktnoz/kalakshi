@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:tsitelkanianta-beladi-dumbadzis-teatri-6@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270106T100000Z
+DTEND:20270106T120000Z
+SUMMARY:წითელკანიანთა ბელადი
+LOCATION:დუმბაძის თეატრი\, თბილისი
+URL:https://kalakshi.ge/e/tsitelkanianta-beladi-dumbadzis-teatri/
+END:VEVENT
+END:VCALENDAR

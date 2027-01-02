@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:glimmer-events-king-david-2@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T190000Z
+DTEND:20270102T210000Z
+SUMMARY:Glimmer Events
+LOCATION:King David\, Tbilisi
+URL:https://kalakshi.ge/en/e/glimmer-events-king-david/
+END:VEVENT
+END:VCALENDAR

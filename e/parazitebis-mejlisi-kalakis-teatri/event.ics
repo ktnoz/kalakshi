@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:parazitebis-mejlisi-kalakis-teatri-27@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270127T160000Z
+DTEND:20270127T180000Z
+SUMMARY:პარაზიტების მეჯლისი
+LOCATION:ქალაქის თეატრი\, თბილისი
+URL:https://kalakshi.ge/e/parazitebis-mejlisi-kalakis-teatri/
+END:VEVENT
+END:VCALENDAR

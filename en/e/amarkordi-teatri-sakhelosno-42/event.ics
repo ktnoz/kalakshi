@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:amarkordi-teatri-sakhelosno-42-14@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270114T160000Z
+DTEND:20270114T180000Z
+SUMMARY:Amarcord
+LOCATION:Theatre Atelier 42\, Tbilisi
+URL:https://kalakshi.ge/en/e/amarkordi-teatri-sakhelosno-42/
+END:VEVENT
+END:VCALENDAR

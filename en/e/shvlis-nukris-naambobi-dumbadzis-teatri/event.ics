@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:shvlis-nukris-naambobi-dumbadzis-teatri-17@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270117T110000Z
+DTEND:20270117T130000Z
+SUMMARY:The Fawn's Tale
+LOCATION:Dumbadze Theatre\, Tbilisi
+URL:https://kalakshi.ge/en/e/shvlis-nukris-naambobi-dumbadzis-teatri/
+END:VEVENT
+END:VCALENDAR

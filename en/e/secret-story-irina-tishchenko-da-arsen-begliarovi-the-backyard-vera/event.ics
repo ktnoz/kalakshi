@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:secret-story-irina-tishchenko-da-arsen-begliarovi-the-backyard-vera-5@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270105T160000Z
+DTEND:20270105T180000Z
+SUMMARY:Secret Story: Irina Tishchenko and Arsen Begliarov
+LOCATION:The Backyard Vera\, Tbilisi
+URL:https://kalakshi.ge/en/e/secret-story-irina-tishchenko-da-arsen-begliarovi-the-backyard-vera/
+END:VEVENT
+END:VCALENDAR

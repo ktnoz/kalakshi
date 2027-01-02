@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:mijachvuli-promete-rustavelis-teatri-17@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270117T150000Z
+DTEND:20270117T170000Z
+SUMMARY:Prometheus Bound
+LOCATION:Rustaveli Theatre\, Rustavi
+URL:https://kalakshi.ge/en/e/mijachvuli-promete-rustavelis-teatri/
+END:VEVENT
+END:VCALENDAR

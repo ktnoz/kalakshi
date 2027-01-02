@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:khandzrebi-factory-tbilisi-22@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270122T150000Z
+DTEND:20270122T170000Z
+SUMMARY:ხანძრები
+LOCATION:Factory Tbilisi\, თბილისი
+URL:https://kalakshi.ge/e/khandzrebi-factory-tbilisi/
+END:VEVENT
+END:VCALENDAR

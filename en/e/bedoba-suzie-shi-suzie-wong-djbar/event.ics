@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:bedoba-suzie-shi-suzie-wong-djbar-2@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T180000Z
+DTEND:20270102T200000Z
+SUMMARY:Bedoba at Suzie
+LOCATION:Suzie Wong DjBar\, Tbilisi
+URL:https://kalakshi.ge/en/e/bedoba-suzie-shi-suzie-wong-djbar/
+END:VEVENT
+END:VCALENDAR

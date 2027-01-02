@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:buki-da-naghara-dedaena-bari-15@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270115T180000Z
+DTEND:20270115T200000Z
+SUMMARY:Buki da Nagara
+LOCATION:Dedaena Bar\, Tbilisi
+URL:https://kalakshi.ge/en/e/buki-da-naghara-dedaena-bari/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:khatvis-vorkshopi-da-kartuli-ghvino-nani-gallery-ingoroqvas-19-24@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270124T110000Z
+DTEND:20270124T130000Z
+SUMMARY:ხატვის ვორქშოპი და ქართული ღვინო
+LOCATION:Nani Gallery\, ინგოროყვას 19\, თბილისი
+URL:https://kalakshi.ge/e/khatvis-vorkshopi-da-kartuli-ghvino-nani-gallery-ingoroqvas-19/
+END:VEVENT
+END:VCALENDAR

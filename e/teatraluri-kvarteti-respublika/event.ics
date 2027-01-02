@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:teatraluri-kvarteti-respublika-7@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270107T170000Z
+DTEND:20270107T190000Z
+SUMMARY:თეატრალური კვარტეტი
+LOCATION:რესპუბლიკა\, თბილისი
+URL:https://kalakshi.ge/e/teatraluri-kvarteti-respublika/
+END:VEVENT
+END:VCALENDAR

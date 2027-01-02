@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:lambalo-da-qasha-dumbadzis-teatri-17@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270117T150000Z
+DTEND:20270117T170000Z
+SUMMARY:Lambalo and Qasha
+LOCATION:Dumbadze Theatre\, Tbilisi
+URL:https://kalakshi.ge/en/e/lambalo-da-qasha-dumbadzis-teatri/
+END:VEVENT
+END:VCALENDAR

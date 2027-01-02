@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:provoke-d-iaponuri-potograpia-potograpiisa-da-multimediis-10@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270116
+SUMMARY:PROVOKE(D): იაპონური ფოტოგრაფია
+LOCATION:ფოტოგრაფიისა და მულტიმედიის მუზეუმი\, თბილისი
+URL:https://kalakshi.ge/e/provoke-d-iaponuri-potograpia-potograpiisa-da-multimediis/
+END:VEVENT
+END:VCALENDAR

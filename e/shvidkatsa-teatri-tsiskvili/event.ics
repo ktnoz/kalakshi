@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:shvidkatsa-teatri-tsiskvili-2@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T190000Z
+DTEND:20270102T210000Z
+SUMMARY:შვიდკაცა
+LOCATION:თეატრი\, წისქვილი\, თბილისი
+URL:https://kalakshi.ge/e/shvidkatsa-teatri-tsiskvili/
+END:VEVENT
+END:VCALENDAR

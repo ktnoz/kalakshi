@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:blue-s-sunday-mechanica-sound-club-3@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270103T170000Z
+DTEND:20270103T190000Z
+SUMMARY:Blue(s) Sunday
+LOCATION:Mechanica Sound Club\, Tbilisi
+URL:https://kalakshi.ge/en/e/blue-s-sunday-mechanica-sound-club/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:datuna-sirbiladze-da-achiko-nizharadze-agrapina-7@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270107T170000Z
+DTEND:20270107T190000Z
+SUMMARY:Datuna Sirbiladze and Achiko Nizharadze
+LOCATION:Agrafina\, Tbilisi
+URL:https://kalakshi.ge/en/e/datuna-sirbiladze-da-achiko-nizharadze-agrapina/
+END:VEVENT
+END:VCALENDAR

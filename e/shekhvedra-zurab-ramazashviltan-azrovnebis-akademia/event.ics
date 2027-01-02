@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:shekhvedra-zurab-ramazashviltan-azrovnebis-akademia-27@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270127T160000Z
+DTEND:20270127T180000Z
+SUMMARY:შეხვედრა ზურაბ რამაზაშვილთან
+LOCATION:აზროვნების აკადემია\, თბილისი
+URL:https://kalakshi.ge/e/shekhvedra-zurab-ramazashviltan-azrovnebis-akademia/
+END:VEVENT
+END:VCALENDAR

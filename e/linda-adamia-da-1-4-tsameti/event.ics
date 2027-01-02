@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:linda-adamia-da-1-4-tsameti-8@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270108T180000Z
+DTEND:20270108T200000Z
+SUMMARY:LINDA ADAMIA და 1/4
+LOCATION:ცამეტი\, თბილისი
+URL:https://kalakshi.ge/e/linda-adamia-da-1-4-tsameti/
+END:VEVENT
+END:VCALENDAR

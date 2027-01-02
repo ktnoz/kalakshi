@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:maknatuna-operashi-operisa-da-baletis-teatri-8@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270201
+SUMMARY:მაკნატუნა ოპერაში
+LOCATION:ოპერისა და ბალეტის თეატრი\, თბილისი
+URL:https://kalakshi.ge/e/maknatuna-operashi-operisa-da-baletis-teatri/
+END:VEVENT
+END:VCALENDAR

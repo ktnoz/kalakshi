@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:drezdeni-maknatuna-art-cinema-9@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270109T100000Z
+DTEND:20270109T120000Z
+SUMMARY:Dresden: The Nutcracker
+LOCATION:Art Cinema\, Tbilisi
+URL:https://kalakshi.ge/en/e/drezdeni-maknatuna-art-cinema/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:chorikana-kalebi-dumbadzis-teatri-5@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270105T150000Z
+DTEND:20270105T170000Z
+SUMMARY:ჭორიკანა ქალები
+LOCATION:დუმბაძის თეატრი\, თბილისი
+URL:https://kalakshi.ge/e/chorikana-kalebi-dumbadzis-teatri/
+END:VEVENT
+END:VCALENDAR

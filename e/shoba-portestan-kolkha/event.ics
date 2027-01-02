@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:shoba-portestan-kolkha-7@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270107T180000Z
+DTEND:20270107T200000Z
+SUMMARY:შობა ფორტესთან
+LOCATION:კოლხა\, თბილისი
+URL:https://kalakshi.ge/e/shoba-portestan-kolkha/
+END:VEVENT
+END:VCALENDAR

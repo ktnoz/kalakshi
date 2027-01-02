@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:frank-danila-kozlovski-griboedovis-teatri-81@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270322T150000Z
+DTEND:20270322T170000Z
+SUMMARY:FRANK: Danila Kozlovsky
+LOCATION:Griboedov Theatre\, Tbilisi
+URL:https://kalakshi.ge/en/e/frank-danila-kozlovski-griboedovis-teatri/
+END:VEVENT
+END:VCALENDAR

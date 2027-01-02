@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:qoveldghe-kameruli-teatri-16@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270116T160000Z
+DTEND:20270116T180000Z
+SUMMARY:ყოველდღე
+LOCATION:კამერული თეატრი\, თბილისი
+URL:https://kalakshi.ge/e/qoveldghe-kameruli-teatri/
+END:VEVENT
+END:VCALENDAR

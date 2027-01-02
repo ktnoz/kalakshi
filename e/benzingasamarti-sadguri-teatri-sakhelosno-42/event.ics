@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:benzingasamarti-sadguri-teatri-sakhelosno-42-12@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270112T160000Z
+DTEND:20270112T180000Z
+SUMMARY:ბენზინგასამართი სადგური
+LOCATION:თეატრი სახელოსნო 42\, თბილისი
+URL:https://kalakshi.ge/e/benzingasamarti-sadguri-teatri-sakhelosno-42/
+END:VEVENT
+END:VCALENDAR

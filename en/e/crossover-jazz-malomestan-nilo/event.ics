@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:crossover-jazz-malomestan-nilo-4@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270104T160000Z
+DTEND:20270104T180000Z
+SUMMARY:Crossover Jazz with Malome
+LOCATION:Nilo\, Tbilisi
+URL:https://kalakshi.ge/en/e/crossover-jazz-malomestan-nilo/
+END:VEVENT
+END:VCALENDAR

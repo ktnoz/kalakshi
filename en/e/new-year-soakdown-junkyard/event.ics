@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:new-year-soakdown-junkyard-9@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270109T150000Z
+DTEND:20270109T170000Z
+SUMMARY:New Year Soakdown
+LOCATION:Junkyard\, Tbilisi
+URL:https://kalakshi.ge/en/e/new-year-soakdown-junkyard/
+END:VEVENT
+END:VCALENDAR

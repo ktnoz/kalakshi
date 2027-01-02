@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:vivaldi-santlis-shukze-otkhi-sezoni-salaridzis-darbazi-16@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270116T160000Z
+DTEND:20270116T180000Z
+SUMMARY:ვივალდი სანთლის შუქზე: ოთხი სეზონი
+LOCATION:სალარიძის დარბაზი\, ბელიაშვილის 68\, თბილისი
+URL:https://kalakshi.ge/e/vivaldi-santlis-shukze-otkhi-sezoni-salaridzis-darbazi/
+END:VEVENT
+END:VCALENDAR

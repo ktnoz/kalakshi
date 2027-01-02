@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:stringless-sherlock-bar-10@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270110T190000Z
+DTEND:20270110T210000Z
+SUMMARY:STRINGLESS
+LOCATION:Sherlock Bar\, თბილისი
+URL:https://kalakshi.ge/e/stringless-sherlock-bar/
+END:VEVENT
+END:VCALENDAR

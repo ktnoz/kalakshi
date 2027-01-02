@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:slay-stage-winter-version-bu-khari-37@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270206T160000Z
+DTEND:20270206T180000Z
+SUMMARY:Slay Stage: Winter Version
+LOCATION:Bu & Khari\, Tbilisi
+URL:https://kalakshi.ge/en/e/slay-stage-winter-version-bu-khari/
+END:VEVENT
+END:VCALENDAR

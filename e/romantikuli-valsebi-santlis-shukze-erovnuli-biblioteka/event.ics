@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:romantikuli-valsebi-santlis-shukze-erovnuli-biblioteka-45@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270214T140000Z
+DTEND:20270214T160000Z
+SUMMARY:რომანტიკული ვალსები სანთლის შუქზე
+LOCATION:ეროვნული ბიბლიოთეკა\, თბილისი
+URL:https://kalakshi.ge/e/romantikuli-valsebi-santlis-shukze-erovnuli-biblioteka/
+END:VEVENT
+END:VCALENDAR

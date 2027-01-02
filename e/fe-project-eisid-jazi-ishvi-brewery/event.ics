@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:fe-project-eisid-jazi-ishvi-brewery-7@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270107T180000Z
+DTEND:20270107T200000Z
+SUMMARY:FE Project: ეისიდ ჯაზი
+LOCATION:ISHVI Brewery\, თბილისი
+URL:https://kalakshi.ge/e/fe-project-eisid-jazi-ishvi-brewery/
+END:VEVENT
+END:VCALENDAR

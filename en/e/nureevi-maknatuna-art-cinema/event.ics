@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:nureevi-maknatuna-art-cinema-7@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270107T110000Z
+DTEND:20270107T130000Z
+SUMMARY:Nureyev: The Nutcracker
+LOCATION:Art Cinema\, Tbilisi
+URL:https://kalakshi.ge/en/e/nureevi-maknatuna-art-cinema/
+END:VEVENT
+END:VCALENDAR

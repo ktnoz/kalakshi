@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:grinchis-akhali-tseli-iliaunis-teatri-3@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270103T090000Z
+DTEND:20270103T110000Z
+SUMMARY:გრინჩის ახალი წელი
+LOCATION:ილიაუნის თეატრი\, თბილისი
+URL:https://kalakshi.ge/e/grinchis-akhali-tseli-iliaunis-teatri/
+END:VEVENT
+END:VCALENDAR

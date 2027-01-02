@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:nino-chkheidze-da-live-band-qalaqi-43@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270212T180000Z
+DTEND:20270212T200000Z
+SUMMARY:ნინო ჩხეიძე და Live Band
+LOCATION:Qalaqi\, თბილისი
+URL:https://kalakshi.ge/e/nino-chkheidze-da-live-band-qalaqi/
+END:VEVENT
+END:VCALENDAR

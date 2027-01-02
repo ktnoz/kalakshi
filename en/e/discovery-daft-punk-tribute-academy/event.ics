@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:discovery-daft-punk-tribute-academy-6@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270106T190000Z
+DTEND:20270106T210000Z
+SUMMARY:Discovery: Daft Punk Tribute
+LOCATION:Academy\, Tbilisi
+URL:https://kalakshi.ge/en/e/discovery-daft-punk-tribute-academy/
+END:VEVENT
+END:VCALENDAR

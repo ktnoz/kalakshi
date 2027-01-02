@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:liza-kereselidze-da-lasha-gochiashvili-dj-seti-tatuza-jazz-club-2@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T173000Z
+DTEND:20270102T193000Z
+SUMMARY:Liza Kereselidze and Lasha Gochiashvili\, DJ set
+LOCATION:Tatuza Jazz Club\, Tbilisi
+URL:https://kalakshi.ge/en/e/liza-kereselidze-da-lasha-gochiashvili-dj-seti-tatuza-jazz-club/
+END:VEVENT
+END:VCALENDAR

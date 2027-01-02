@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:black-dog-dj-saghamo-tsekhi-black-dog-pub-house-2@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Black Dog: DJ night
+LOCATION:Zeche: Black Dog Pub House\, Tbilisi
+URL:https://kalakshi.ge/en/e/black-dog-dj-saghamo-tsekhi-black-dog-pub-house/
+END:VEVENT
+END:VCALENDAR

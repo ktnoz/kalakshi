@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:sakartvelos-khmebi-shobis-hangebi-gabriadze-wonders-station-6@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270106T160000Z
+DTEND:20270106T180000Z
+SUMMARY:Voices of Georgia: Christmas Melodies
+LOCATION:Gabriadze Wonders Station\, Tbilisi
+URL:https://kalakshi.ge/en/e/sakartvelos-khmebi-shobis-hangebi-gabriadze-wonders-station/
+END:VEVENT
+END:VCALENDAR

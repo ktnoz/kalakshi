@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:franciskos-old-new-year-kostavas-45-13@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270113T190000Z
+DTEND:20270113T210000Z
+SUMMARY:Franciskos: Old New Year
+LOCATION:კოსტავას 45\, თბილისი
+URL:https://kalakshi.ge/e/franciskos-old-new-year-kostavas-45/
+END:VEVENT
+END:VCALENDAR

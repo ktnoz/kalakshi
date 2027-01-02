@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:inarnare-hibiskustan-noble-savage-8@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270108T190000Z
+DTEND:20270108T210000Z
+SUMMARY:Inarnare with Hibiscus
+LOCATION:Noble Savage\, Tbilisi
+URL:https://kalakshi.ge/en/e/inarnare-hibiskustan-noble-savage/
+END:VEVENT
+END:VCALENDAR

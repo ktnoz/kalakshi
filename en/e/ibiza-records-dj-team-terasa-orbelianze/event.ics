@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:ibiza-records-dj-team-terasa-orbelianze-2@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T190000Z
+DTEND:20270102T210000Z
+SUMMARY:Ibiza Records DJ Team
+LOCATION:Terrace on Orbeliani\, Tbilisi
+URL:https://kalakshi.ge/en/e/ibiza-records-dj-team-terasa-orbelianze/
+END:VEVENT
+END:VCALENDAR

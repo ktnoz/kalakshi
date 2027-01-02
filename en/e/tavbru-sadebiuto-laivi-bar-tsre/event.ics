@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:tavbru-sadebiuto-laivi-bar-tsre-8@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270108T170000Z
+DTEND:20270108T190000Z
+SUMMARY:TAVBRU\, debut live
+LOCATION:Bar Tsre\, Tbilisi
+URL:https://kalakshi.ge/en/e/tavbru-sadebiuto-laivi-bar-tsre/
+END:VEVENT
+END:VCALENDAR

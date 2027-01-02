@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:keinemusik-me-da-adam-port-loko-parki-79@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270320T170000Z
+DTEND:20270320T190000Z
+SUMMARY:Keinemusik: &ME and Adam Port
+LOCATION:Loco Park\, Tbilisi
+URL:https://kalakshi.ge/en/e/keinemusik-me-da-adam-port-loko-parki/
+END:VEVENT
+END:VCALENDAR

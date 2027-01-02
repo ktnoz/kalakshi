@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:tangos-vorkshopi-juanma-da-tekla-kalakis-teatri-5@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270105T153000Z
+DTEND:20270105T173000Z
+SUMMARY:ტანგოს ვორქშოპი: Juanma და თეკლა
+LOCATION:ქალაქის თეატრი\, თბილისი
+URL:https://kalakshi.ge/e/tangos-vorkshopi-juanma-da-tekla-kalakis-teatri/
+END:VEVENT
+END:VCALENDAR

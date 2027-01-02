@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:vivaldi-da-maks-rikhteri-santlis-shukze-salaridzis-darbazi-66@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270307T150000Z
+DTEND:20270307T170000Z
+SUMMARY:Vivaldi recomposed by Max Richter\, by Candlelight
+LOCATION:Salaridze Hall\, 68 Beliashvili St\, Tbilisi
+URL:https://kalakshi.ge/en/e/vivaldi-da-maks-rikhteri-santlis-shukze-salaridzis-darbazi/
+END:VEVENT
+END:VCALENDAR

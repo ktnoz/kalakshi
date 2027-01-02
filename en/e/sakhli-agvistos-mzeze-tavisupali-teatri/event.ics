@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:sakhli-agvistos-mzeze-tavisupali-teatri-27@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270127T150000Z
+DTEND:20270127T170000Z
+SUMMARY:A House in the August Sun
+LOCATION:Tavisupali (Free) Theatre\, Tbilisi
+URL:https://kalakshi.ge/en/e/sakhli-agvistos-mzeze-tavisupali-teatri/
+END:VEVENT
+END:VCALENDAR

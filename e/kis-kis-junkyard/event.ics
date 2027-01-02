@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:kis-kis-junkyard-64@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270305T160000Z
+DTEND:20270305T180000Z
+SUMMARY:კის-კის
+LOCATION:Junkyard\, თბილისი
+URL:https://kalakshi.ge/e/kis-kis-junkyard/
+END:VEVENT
+END:VCALENDAR

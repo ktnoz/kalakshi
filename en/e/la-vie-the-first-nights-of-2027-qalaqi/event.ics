@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:la-vie-the-first-nights-of-2027-qalaqi-2@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T170000Z
+DTEND:20270102T190000Z
+SUMMARY:La Vie: The First Nights of 2027
+LOCATION:Qalaqi\, Tbilisi
+URL:https://kalakshi.ge/en/e/la-vie-the-first-nights-of-2027-qalaqi/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:oto-tsekhi-brouge-3@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Oto
+LOCATION:ცეხი: Brouge\, თბილისი
+URL:https://kalakshi.ge/e/oto-tsekhi-brouge/
+END:VEVENT
+END:VCALENDAR

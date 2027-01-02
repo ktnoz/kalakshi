@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:the-blues-burnouts-philosof-club-5@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270105T173000Z
+DTEND:20270105T193000Z
+SUMMARY:The Blues Burnouts
+LOCATION:Philosof Club\, თბილისი
+URL:https://kalakshi.ge/e/the-blues-burnouts-philosof-club/
+END:VEVENT
+END:VCALENDAR

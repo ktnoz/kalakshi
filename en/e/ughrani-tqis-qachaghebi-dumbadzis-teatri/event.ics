@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:ughrani-tqis-qachaghebi-dumbadzis-teatri-3@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270103T140000Z
+DTEND:20270103T160000Z
+SUMMARY:Robbers of the Deep Forest
+LOCATION:Dumbadze Theatre\, Tbilisi
+URL:https://kalakshi.ge/en/e/ughrani-tqis-qachaghebi-dumbadzis-teatri/
+END:VEVENT
+END:VCALENDAR

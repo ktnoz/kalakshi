@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:santas-sakhli-tojinebis-sakhli-6@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270108
+SUMMARY:სანტას სახლი
+LOCATION:თოჯინების სახლი\, თბილისი
+URL:https://kalakshi.ge/e/santas-sakhli-tojinebis-sakhli/
+END:VEVENT
+END:VCALENDAR

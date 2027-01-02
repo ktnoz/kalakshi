@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:lex-seni-da-nino-chkheidze-tsameti-2@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T180000Z
+DTEND:20270102T200000Z
+SUMMARY:LEX-SENI და ნინო ჩხეიძე
+LOCATION:ცამეტი\, თბილისი
+URL:https://kalakshi.ge/e/lex-seni-da-nino-chkheidze-tsameti/
+END:VEVENT
+END:VCALENDAR

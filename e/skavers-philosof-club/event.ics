@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:skavers-philosof-club-8@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270108T170000Z
+DTEND:20270108T190000Z
+SUMMARY:SKAVERS
+LOCATION:Philosof Club\, თბილისი
+URL:https://kalakshi.ge/e/skavers-philosof-club/
+END:VEVENT
+END:VCALENDAR

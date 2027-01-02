@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:edsel-gomez-trio-da-anamaria-burduli-tatuza-jazz-club-13@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Edsel Gomez Trio და Anamaria Burduli
+LOCATION:Tatuza Jazz Club\, თბილისი
+URL:https://kalakshi.ge/e/edsel-gomez-trio-da-anamaria-burduli-tatuza-jazz-club/
+END:VEVENT
+END:VCALENDAR

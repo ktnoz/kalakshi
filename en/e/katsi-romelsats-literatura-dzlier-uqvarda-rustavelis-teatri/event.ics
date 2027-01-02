@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:katsi-romelsats-literatura-dzlier-uqvarda-rustavelis-teatri-22@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270122T150000Z
+DTEND:20270122T170000Z
+SUMMARY:The Man Who Loved Literature Very Much
+LOCATION:Rustaveli Theatre\, Rustavi
+URL:https://kalakshi.ge/en/e/katsi-romelsats-literatura-dzlier-uqvarda-rustavelis-teatri/
+END:VEVENT
+END:VCALENDAR

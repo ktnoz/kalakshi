@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:erovnuli-galerea-dimitri-shevardnadzis-2@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T060000Z
+DTEND:20270102T080000Z
+SUMMARY:ეროვნული გალერეა
+LOCATION:დიმიტრი შევარდნაძის ეროვნული გალერეა\, თბილისი
+URL:https://kalakshi.ge/e/erovnuli-galerea-dimitri-shevardnadzis/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:beka-gochiashvili-temuriko-diasamidze-maxime-respublika-2@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T190000Z
+DTEND:20270102T210000Z
+SUMMARY:ბექა გოჩიაშვილი\, თემურიკო დიასამიძე\, Maxime Machaidze
+LOCATION:რესპუბლიკა\, თბილისი
+URL:https://kalakshi.ge/e/beka-gochiashvili-temuriko-diasamidze-maxime-respublika/
+END:VEVENT
+END:VCALENDAR

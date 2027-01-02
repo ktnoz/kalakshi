@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:kartuli-saakhaltslo-simgherebi-paper-box-2@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T180000Z
+DTEND:20270102T200000Z
+SUMMARY:Georgian New Year Songs
+LOCATION:Paper Box\, Tbilisi
+URL:https://kalakshi.ge/en/e/kartuli-saakhaltslo-simgherebi-paper-box/
+END:VEVENT
+END:VCALENDAR

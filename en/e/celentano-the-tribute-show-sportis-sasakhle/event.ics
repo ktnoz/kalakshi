@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:celentano-the-tribute-show-sportis-sasakhle-135@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270515T150000Z
+DTEND:20270515T170000Z
+SUMMARY:Celentano! The Tribute Show
+LOCATION:Sports Palace\, Tbilisi
+URL:https://kalakshi.ge/en/e/celentano-the-tribute-show-sportis-sasakhle/
+END:VEVENT
+END:VCALENDAR

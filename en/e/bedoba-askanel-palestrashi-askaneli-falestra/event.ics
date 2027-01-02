@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:bedoba-askanel-palestrashi-askaneli-falestra-2@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T160000Z
+DTEND:20270102T180000Z
+SUMMARY:Bedoba at Askaneli Falestra
+LOCATION:Askaneli Falestra\, Tbilisi
+URL:https://kalakshi.ge/en/e/bedoba-askanel-palestrashi-askaneli-falestra/
+END:VEVENT
+END:VCALENDAR

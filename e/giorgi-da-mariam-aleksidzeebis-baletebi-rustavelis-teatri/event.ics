@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:giorgi-da-mariam-aleksidzeebis-baletebi-rustavelis-teatri-32@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270201T160000Z
+DTEND:20270201T180000Z
+SUMMARY:გიორგი და მარიამ ალექსიძეების ბალეტები
+LOCATION:რუსთაველის თეატრი\, რუსთავი
+URL:https://kalakshi.ge/e/giorgi-da-mariam-aleksidzeebis-baletebi-rustavelis-teatri/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:venis-opera-jadosnuri-pleita-art-cinema-3@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270103T130000Z
+DTEND:20270103T150000Z
+SUMMARY:Vienna Opera: The Magic Flute
+LOCATION:Art Cinema\, Tbilisi
+URL:https://kalakshi.ge/en/e/venis-opera-jadosnuri-pleita-art-cinema/
+END:VEVENT
+END:VCALENDAR

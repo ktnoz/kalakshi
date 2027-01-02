@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:musika-teatrshi-gabriadze-wonders-station-10@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
+SUMMARY:მუსიკა თეატრში
+LOCATION:Gabriadze Wonders Station\, თბილისი
+URL:https://kalakshi.ge/e/musika-teatrshi-gabriadze-wonders-station/
+END:VEVENT
+END:VCALENDAR

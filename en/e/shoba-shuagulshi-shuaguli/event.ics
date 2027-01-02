@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:shoba-shuagulshi-shuaguli-7@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270107T160000Z
+DTEND:20270107T180000Z
+SUMMARY:Christmas at Shuaguli
+LOCATION:Shuaguli\, Tbilisi
+URL:https://kalakshi.ge/en/e/shoba-shuagulshi-shuaguli/
+END:VEVENT
+END:VCALENDAR

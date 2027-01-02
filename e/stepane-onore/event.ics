@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:stepane-onore-2@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T190000Z
+DTEND:20270102T210000Z
+SUMMARY:სტეფანე
+LOCATION:ონორე\, თბილისი
+URL:https://kalakshi.ge/e/stepane-onore/
+END:VEVENT
+END:VCALENDAR

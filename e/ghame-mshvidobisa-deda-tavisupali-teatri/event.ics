@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:ghame-mshvidobisa-deda-tavisupali-teatri-31@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270131T160000Z
+DTEND:20270131T180000Z
+SUMMARY:ღამე მშვიდობისა\, დედა
+LOCATION:თავისუფალი თეატრი\, თბილისი
+URL:https://kalakshi.ge/e/ghame-mshvidobisa-deda-tavisupali-teatri/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:bakhi-shonbergi-gabriadze-wonders-station-4@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270104T160000Z
+DTEND:20270104T180000Z
+SUMMARY:ბახი\, შონბერგი
+LOCATION:Gabriadze Wonders Station\, თბილისი
+URL:https://kalakshi.ge/e/bakhi-shonbergi-gabriadze-wonders-station/
+END:VEVENT
+END:VCALENDAR

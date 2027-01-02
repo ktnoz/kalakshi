@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:tsqeulimts-iqos-orive-gvari-kalakis-teatri-20@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270120T160000Z
+DTEND:20270120T180000Z
+SUMMARY:A Plague o' Both Your Houses
+LOCATION:City Theatre\, Tbilisi
+URL:https://kalakshi.ge/en/e/tsqeulimts-iqos-orive-gvari-kalakis-teatri/
+END:VEVENT
+END:VCALENDAR

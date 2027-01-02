@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:qinulis-hokei-20-tslamdelta-msoplio-chempionati-qinulis-arena-10@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270117
+SUMMARY:ყინულის ჰოკეი: 20-წლამდელთა მსოფლიო ჩემპიონატი
+LOCATION:ყინულის არენა\, თბილისი
+URL:https://kalakshi.ge/e/qinulis-hokei-20-tslamdelta-msoplio-chempionati-qinulis-arena/
+END:VEVENT
+END:VCALENDAR

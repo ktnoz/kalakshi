@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:frank-sinatra-by-candlelight-nilo-9@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270109T160000Z
+DTEND:20270109T180000Z
+SUMMARY:Frank Sinatra by Candlelight
+LOCATION:Nilo\, Tbilisi
+URL:https://kalakshi.ge/en/e/frank-sinatra-by-candlelight-nilo/
+END:VEVENT
+END:VCALENDAR

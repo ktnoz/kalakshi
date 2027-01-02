@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:kaos-is-okros-dabadebis-dghe-from1990till-tsekhi-kaos-bar-2@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Kaos Golden Birthday: From1990till
+LOCATION:Zeche: Kaos Bar\, Tbilisi
+URL:https://kalakshi.ge/en/e/kaos-is-okros-dabadebis-dghe-from1990till-tsekhi-kaos-bar/
+END:VEVENT
+END:VCALENDAR

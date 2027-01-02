@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalakshi.ge//events
+BEGIN:VEVENT
+UID:torcho-sachashnike-8@kalakshi.ge
+DTSTAMP:20270102T000000Z
+DTSTART:20270108T195900Z
+DTEND:20270108T215900Z
+SUMMARY:თორჩო
+LOCATION:საჭაშნიკე\, თბილისი
+URL:https://kalakshi.ge/e/torcho-sachashnike/
+END:VEVENT
+END:VCALENDAR
