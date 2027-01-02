@@ -1,0 +1,29 @@
+# ყოველ ღამე თავიდან აწყობს Google-ის გვერდებს (დღეს, შაბათ-კვირა, sitemap). ახალ ივენთებს არ ამატებს.
+name: seo-nightly
+on:
+  schedule:
+    - cron: '7 20 * * *' # 00:07 თბილისის დროით
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: seo-nightly
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tools/seo.mjs
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "SEO: nightly rebuild"
+          git push
+          # commits made with this token do not start a Pages build on their own
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
