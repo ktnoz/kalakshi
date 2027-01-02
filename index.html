@@ -44,11 +44,8 @@ a{color:inherit}button,input{font:inherit;color:inherit}button{cursor:pointer}
 @keyframes d{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
 @media(max-width:560px){.hero .in{grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:4px}.hero .l{padding-block:22px 18px}.hero svg{height:auto}.hero h1{font-size:12vw}#say{font-size:13px;padding:7px 9px;margin-top:0;border-radius:14px}}
 </style>
-<header class="hero"><div class="in top"><nav class="lg" aria-label="Language"><a href="./" lang="ka" hreflang="ka" title="ქართული" aria-label="ქართული" aria-current="true"><svg viewBox="0 0 30 30" aria-hidden="true"><path fill="#fff" d="M0 0h30v30H0z"/><path fill="#e8112d" d="M12.300 0h5.400v30h-5.400zM0 12.300h30v5.400H0z"/><g fill="#e8112d"><path id="bx" d="M7.200 4.700h1.800v2.300h2.300v1.800H9v2.300H7.200V8.800H4.900V7h2.300z"/><use href="#bx" x="13.800"/><use href="#bx" y="14.200"/><use href="#bx" x="13.800" y="14.200"/></g></svg></a><a href="en/" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 30 30" aria-hidden="true"><path fill="#1f3a7a" d="M0 0h30v30H0z"/><path stroke="#fff" stroke-width="6" d="M0 0l30 30M30 0L0 30"/><path stroke="#d22f3a" stroke-width="2.400" d="M0 0l30 30M30 0L0 30"/><path stroke="#fff" stroke-width="9" d="M15 0v30M0 15h30"/><path stroke="#d22f3a" stroke-width="5" d="M15 0v30M0 15h30"/></svg></a></nav><button id="me" type="button" aria-label="შესვლა"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.200"/><path d="M3.800 20.500a8.200 8.200 0 0 1 16.400 0"/></svg></button><button id="dn" type="button" aria-label="ღამის რეჟიმი" title="დღე / ღამე"><svg class="mo" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg><svg class="su" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.500"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M5 5l1.700 1.700M17.300 17.300L19 19M19 5l-1.700 1.700M6.700 17.300L5 19"/></svg></button></div><div class="in"><div class="l"><h1 class="logo" translate="no">kalakshi<span>.ge</span></h1>
-<p class="sl">გაიგე, რა ხდება ქალაქში.</p>
-<p>თბილისის ივენთები ერთ კალენდარში. ყოველდღე რამდენიმეს გირჩევთ, დანარჩენს შენ აარჩევ.</p>
-<div class="acts"><button class="btn" id="plan">დამიგეგმე საღამო</button><button class="btn alt" id="rnd">ხინკალმა გადაწყვიტოს</button><button class="btn alt" id="now2">ახლა რა ხდება</button></div></div>
-<div class="kh"><p id="say" aria-live="polite">თითი დამაჭირე. ოღონდ ჩანგალი არა.</p><button id="kb" aria-label="დააჭირე ხინკალს"><svg viewBox="-16 0 556 560" aria-hidden="true">
+<header class="hero" id="top"><div class="in tb"><a class="logo" href="./" translate="no">kalakshi<span>.ge</span></a><div class="tools"><nav class="lg" aria-label="Language"><a href="./" lang="ka" hreflang="ka" title="ქართული" aria-label="ქართული" aria-current="true"><svg viewBox="0 0 30 30" aria-hidden="true"><path fill="#fff" d="M0 0h30v30H0z"/><path fill="#e8112d" d="M12.300 0h5.400v30h-5.400zM0 12.300h30v5.400H0z"/><g fill="#e8112d"><path id="bx" d="M7.200 4.700h1.800v2.300h2.300v1.800H9v2.300H7.200V8.800H4.900V7h2.300z"/><use href="#bx" x="13.800"/><use href="#bx" y="14.200"/><use href="#bx" x="13.800" y="14.200"/></g></svg></a><a href="en/" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 30 30" aria-hidden="true"><path fill="#1f3a7a" d="M0 0h30v30H0z"/><path stroke="#fff" stroke-width="6" d="M0 0l30 30M30 0L0 30"/><path stroke="#d22f3a" stroke-width="2.400" d="M0 0l30 30M30 0L0 30"/><path stroke="#fff" stroke-width="9" d="M15 0v30M0 15h30"/><path stroke="#d22f3a" stroke-width="5" d="M15 0v30M0 15h30"/></svg></a></nav><button id="myl" type="button" aria-label="ჩემი სია" title="ჩემი სია"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500C5 15.600 2.500 12 2.500 8.400A5 5 0 0 1 12 6a5 5 0 0 1 9.500 2.400c0 3.600-2.500 7.200-9.500 12.100z"/></svg></button><button id="me" type="button" aria-label="შესვლა"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.200"/><path d="M3.800 20.500a8.200 8.200 0 0 1 16.400 0"/></svg></button><button id="dn" type="button" aria-label="ღამის რეჟიმი" title="დღე / ღამე"><svg class="mo" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg><svg class="su" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.500"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M5 5l1.700 1.700M17.300 17.300L19 19M19 5l-1.700 1.700M6.700 17.300L5 19"/></svg></button></div></div>
+<div class="in hl"><div><h1 id="h1"></h1><p id="say" aria-live="polite"></p></div><button id="kb" aria-label="დააჭირე ხინკალს"><svg viewBox="-16 0 556 560" aria-hidden="true">
 <ellipse cx="260" cy="536" rx="170" ry="16" fill="#1d0512" opacity=".28"/>
 <g class="dance"><g class="limb" fill="none" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"><path d="M215 405L196 462L222 512"/><path d="M305 405L338 452L322 512"/><path d="M112 282L54 236L72 158"/><path d="M408 282L470 300L494 232"/></g>
 <g stroke="#1d0512" stroke-width="5" stroke-linejoin="round"><path fill="#fff" d="M206 498h36l6 20h-70c0-12 14-16 28-20z"/><path class="t8" d="M176 517h74v13h-74z"/><path fill="#fff" d="M304 498h36c14 4 30 8 30 20h-72z"/><path class="t8" d="M296 517h76v13h-76z"/><circle cx="73" cy="150" r="17" class="t6"/><circle cx="496" cy="224" r="17" class="t6"/></g>
@@ -56,7 +53,9 @@ a{color:inherit}button,input{font:inherit;color:inherit}button{cursor:pointer}
 <g stroke="#1d0512" stroke-width="5" stroke-linejoin="round"><path fill="#1d0512" d="M140 222q118 26 240 0l-4 24h-232z"/><path class="t7" d="M148 234h98c2 48-16 66-46 66s-52-22-52-66z"/><path class="t7" d="M274 234h98c0 44-22 66-52 66s-48-18-46-66z"/></g>
 <path d="M164 246h30l-20 32q-10-12-10-32zM290 246h30l-20 32q-10-12-10-32z" fill="#fff" opacity=".75"/>
 <path d="M222 334q40 32 82-4" fill="none" stroke="#1d0512" stroke-width="9" stroke-linecap="round"/></g>
-<g fill="#fff" stroke="#1d0512" stroke-width="3" stroke-linejoin="round"><path d="M128 66l8 22 22 8-22 8-8 22-8-22-22-8 22-8z"/><path d="M424 96l10 28 28 10-28 10-10 28-10-28-28-10 28-10z"/><path d="M462 392l6 17 17 6-17 6-6 17-6-17-17-6 17-6z"/></g></svg></button></div></div></header>
+<g fill="#fff" stroke="#1d0512" stroke-width="3" stroke-linejoin="round"><path d="M128 66l8 22 22 8-22 8-8 22-8-22-22-8 22-8z"/><path d="M424 96l10 28 28 10-28 10-10 28-10-28-28-10 28-10z"/><path d="M462 392l6 17 17 6-17 6-6 17-6-17-17-6 17-6z"/></g></svg></button></div>
+<div class="in"><div id="strip" role="group" aria-label="დღის არჩევა"></div></div>
+<div class="in wl"><div id="ton"></div></div></header>
 
 <style>
 .ton{background:var(--sun);border-block:4px solid var(--ink);padding-block:22px 26px}
@@ -67,7 +66,7 @@ a{color:inherit}button,input{font:inherit;color:inherit}button{cursor:pointer}
 .k small{font-size:14px;font-weight:700}.k time{font-weight:900;font-size:18px}.k b{grid-column:1/-1;font-size:22px;font-weight:900;font-stretch:70%;line-height:1.15;margin-block:4px;overflow-wrap:break-word}.k span{grid-column:1/-1;font-size:15px;font-weight:600}
 @media(max-width:640px){#ton{grid-template-columns:minmax(0,1fr);gap:10px}.k{padding:11px 14px}.k b{font-size:19px}}
 </style>
-<section class="ton"><div class="in"><h2 id="tonh"></h2><div id="ton"></div></div></section>
+
 
 <style>
 .bar{background:var(--ink);color:#fff;padding-block:10px}
@@ -95,9 +94,8 @@ a{color:inherit}button,input{font:inherit;color:inherit}button{cursor:pointer}
 .dots{display:none}
 @media(max-width:800px){.d{min-height:74px;padding:7px 5px;text-align:center}.d em,.d u,.d strong small{display:none}.d strong{display:block;font-size:26px}.dots{display:flex;flex-wrap:wrap;justify-content:center;gap:3px;margin-top:auto}.dots s{width:9px;height:9px;border:1.5px solid var(--ink);border-radius:50%;background:var(--card)}.dots .dance-c{background:var(--ink)}.dots .live-c{background:var(--red)}.dots .jazz-c{background:var(--blue)}.dots .geo-c{background:var(--geo)}.dots .class-c{background:var(--cls)}.dots .art-c{background:var(--art)}.dots .work-c{background:var(--wrk)}.g{gap:2px;border-width:3px;border-radius:16px}.g span{font-size:13px;padding:8px 0}}
 </style>
-<nav class="bar" aria-label="კატეგორიები"><div class="in"><div class="row" id="vibes"></div></div></nav>
-<section class="in cal"><div class="ch"><div class="mn"><button class="ar" id="prev" aria-label="წინა თვე">‹</button><h2 id="mt" aria-live="polite"></h2><button class="ar" id="next" aria-label="შემდეგი თვე">›</button></div><input id="q" type="search" placeholder="არტისტი ან ადგილი" aria-label="ძებნა"></div>
-<div class="g" id="cal"></div></section>
+
+
 
 <style>
 .day{background:var(--card);border-top:4px solid var(--ink);padding-block:36px 60px;scroll-margin-top:0}
@@ -124,7 +122,13 @@ a{color:inherit}button,input{font:inherit;color:inherit}button{cursor:pointer}
 dialog{width:min(560px,calc(100% - 32px));padding:22px;border:4px solid var(--ink);border-radius:24px;background:var(--sun);color:var(--ink)}dialog::backdrop{background:#0b0c10cc}
 dialog h3{font-size:clamp(32px,7vw,50px);margin:6px 0 12px;overflow-wrap:break-word}dialog p{font-size:18px;font-weight:600}.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.btn.alt{background:var(--card)}
 </style>
-<section class="day" id="day"><div class="in"><div class="dh"><div><h2 id="ttl"></h2><p id="cnt" aria-live="polite"></p><p class="hint" id="hint"></p></div><div class="row" id="parts"></div></div><div id="flt"></div><div id="list"></div></div></section>
+<section class="in cal" id="calx" hidden><div class="ch"><div class="mn"><button class="ar" id="prev" aria-label="წინა თვე">‹</button><h2 id="mt" aria-live="polite"></h2><button class="ar" id="next" aria-label="შემდეგი თვე">›</button></div></div>
+<div class="g" id="cal"></div></section>
+<section class="day" id="day"><div class="in"><div class="dh"><div><h2 id="ttl"></h2><p id="cnt" aria-live="polite"></p></div><div class="sr"><input id="q" type="search" placeholder="არტისტი ან ადგილი" aria-label="ძებნა"><button class="chip" id="fbtn" aria-expanded="false" aria-controls="fp">ფილტრი</button></div></div>
+<div class="row" id="vibes" role="group" aria-label="კატეგორიები"></div><div id="fp" hidden><div class="row" id="parts"></div><div id="flt"></div></div><div id="list"></div><p class="hint" id="hint"></p></div></section>
+<section class="tri"><div class="in"><h2>ვერ გადაწყვიტე?</h2><div class="tr3"><button id="plan"><b>დამიგეგმე საღამო</b><span>სამი კითხვა და მზა გეგმა: სად ივახშმო, რა ნახო და სად მოიარო მერე.</span></button><button id="rnd"><b>ხინკალმა გადაწყვიტოს</b><span>შემთხვევითი ივენთი. პასუხისმგებლობას ხინკალი იღებს.</span></button><button id="f-poll"><b>აირჩიეთ ერთად</b><span>სამ ვარიანტს ჩატში აგდებ და ყველა ხმას აძლევს. ვინც არ მისცა, ის მოჰყვება.</span></button></div></div></section>
+<!--READ--><section class="rd" id="read"><div class="in"><h2>წასაკითხი, სანამ მზადდები</h2><div class="rl"><a class="r1" href="/read/bedoba/"><b>ბედობა: დღე, როცა დივანზე წოლა სარისკოა</b><span>2 იანვარს როგორც გაატარებ, ისეთი წელი გექნებაო. მოკლე ინსტრუქცია მათთვის, ვისაც ბედისა ცოტათი მაინც სჯერა.</span></a><a class="r2" href="/read/first-time-jazz/"><b>პირველად ჯაზკლუბში: როდის ვტაშოთ და სხვა საშიში კითხვები</b><span>როდის უკრავენ ტაშს, რა არის ჯემი და რატომ ნუ მოჰყვები ბიძაშვილის ქორწილს კონტრაბასის სოლოს დროს.</span></a><a class="r2" href="/read/date-under-30/"><b>პაემანი 30 ლარად. იაფი არ გამოჩნდება, პირობა</b><span>როგორ წახვიდე პაემანზე ისე, რომ ხელფასამდე კიდევ ერთხელ წასვლაც შეგეძლოს.</span></a><a class="r2" href="/read/old-new-year/"><b>ძველით ახალი წელი: მეორე შანსი მათთვის, ვისაც ჩაეძინა</b><span>რატომ ვზეიმობთ ახალ წელს 14 იანვარსაც და რა ვუთხრათ უცხოელ სტუმარს, რომელსაც ეს ვერ გაუგია.</span></a><a class="r2" href="/read/late-night-food/"><b>ღამის სამი საათია და ხინკალი გინდა</b><span>შვიდი ადგილი, რომელიც გვიან ღამითაც ღიაა, და ერთი რჩევა, რომელსაც მაინც არავინ დაიჯერებს.</span></a></div><a class="all" href="/read/">ყველა ტექსტი</a></div></section><!--/READ-->
+
 
 <style>
 .packs{background:var(--bg);border-top:4px solid var(--ink);padding-block:48px 54px}
@@ -140,9 +144,7 @@ dialog h3{font-size:clamp(32px,7vw,50px);margin:6px 0 12px;overflow-wrap:break-w
 .packs .src{margin-top:18px;font-size:15px;font-weight:600;max-width:72ch}
 @media(max-width:480px){.pk{padding:16px}.pk li{grid-template-columns:minmax(0,1fr);gap:4px}}
 </style>
-<section class="packs" id="packs"><div class="in"><h2>საღამოს მარშრუტები</h2>
-<p class="lead">ვახშამი, შემდეგ ბარი და ცეკვა, ბოლოს რამე ცხელი. საათები პარასკევისა და შაბათისაა.</p><div id="pk"></div>
-<p class="src">თუ სვამთ, საჭესთან ნუ დაჯდებით. საათები Google Maps-იდანაა, გასვლამდე გადაამოწმეთ.</p></div></section>
+
 
 <style>
 .tag.dl{background:none;border-style:dashed;margin-left:6px}
@@ -154,9 +156,7 @@ dialog h3{font-size:clamp(32px,7vw,50px);margin:6px 0 12px;overflow-wrap:break-w
 .sg li b{font-size:18px;font-weight:800;display:block}.sg li a{display:inline-block;padding:8px 14px 8px 0;font-weight:700}
 .end{background:var(--ink);color:#fff;padding-block:40px}.end p{max-width:72ch}.end p+p{margin-top:12px}
 </style>
-<section class="spots"><div class="in"><h2>კარგი ადგილები</h2>
-<p class="lead">სად ივახშმოთ, სად დალიოთ ღვინო და სად დაისვენოთ. დღესასწაულებზე ზოგი ადგილი დაკეტილია, ჯობს წინასწარ დარეკოთ.</p>
-<div class="sg" id="spots"></div></div></section>
+
 <style>
 .late{background:var(--ink);color:#fff;padding-block:48px 52px;border-top:4px solid var(--ink)}
 .late p.lead{max-width:60ch;margin:10px 0 24px}
@@ -166,9 +166,7 @@ dialog h3{font-size:clamp(32px,7vw,50px);margin:6px 0 12px;overflow-wrap:break-w
 .lt .st button{color:color-mix(in srgb,var(--ink) 32%,transparent)}.lt .st button.on{color:var(--ink)}
 .late .src{font-size:14px;margin-top:18px;color:var(--soft)}
 </style>
-<section class="late" id="latefood"><div class="in"><h2>სად ვჭამოთ გვიან ღამით</h2>
-<p class="lead">ადგილები, რომლებიც გვიანობამდე ან მთელი ღამე მუშაობს.</p><div id="late"></div>
-<p class="src">საათები და „Google“ ქულები Google Maps-იდანაა, 1 იანვრის მდგომარეობით. ვარსკვლავები კი ჩვენი ხალხისაა. დღესასწაულებზე საათები იცვლება, ტაქსამდე დარეკე.</p></div></section>
+<section class="plc" id="packs"><div class="in"><h2>სად ვივახშმოთ, სად გავაგრძელოთ</h2><div class="row" id="ptabs" role="group" aria-label="ადგილები"></div><div id="pk"></div><div id="late" hidden></div><div id="spots" hidden></div><p class="src">საათები და Google-ის ქულები Google Maps-იდანაა, 1 იანვრის მდგომარეობით. გასვლამდე დარეკე. თუ სვამ, საჭესთან ნუ დაჯდები.</p></div></section>
 
 <!--SEO-LINKS--><style>.sl2{max-width:1120px;margin:0 auto;padding:26px 16px}.sl2 h2{font-size:22px;margin:0 0 10px}.sl2 p{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 10px}.sl2 a{color:inherit;padding:6px 0}</style><nav class="sl2" aria-label="ივენთები თბილისში"><h2>ივენთები თბილისში</h2><p><a href="/today/">დღეს</a> <a href="/weekend/">შაბათ-კვირას</a> <a href="/concerts/">კონცერტები</a> <a href="/jazz/">ჯაზი</a> <a href="/clubs/">კლუბები</a> <a href="/theatre/">თეატრი</a> <a href="/kids/">ბავშვებს</a> <a href="/exhibitions/">გამოფენები</a> <a href="/date-night/">პაემანი</a> <a href="/free/">უფასო</a></p><p><a href="/venue/dumbadzis-teatri/">დუმბაძის თეატრი</a> <a href="/venue/tavisupali-teatri/">თავისუფალი თეატრი</a> <a href="/venue/teatri-sakhelosno-42/">თეატრი სახელოსნო 42</a> <a href="/venue/tatuza-jazz-club/">Tatuza Jazz Club</a> <a href="/venue/rustavelis-teatri/">რუსთაველის თეატრი</a> <a href="/venue/kalakis-teatri/">ქალაქის თეატრი</a> <a href="/venue/salaridzis-darbazi-beliashvilis-68/">სალარიძის დარბაზი, ბელიაშვილის 68</a> <a href="/venue/academy/">Academy</a> <a href="/venue/1984-jazz-club/">1984 Jazz Club</a> <a href="/venue/griboedovis-teatri/">გრიბოედოვის თეატრი</a> <a href="/venue/nilo/">Nilo</a> <a href="/venue/tsameti/">ცამეტი</a> <a href="/venue/agrapina/">აგრაფინა</a> <a href="/venue/noble-savage/">Noble Savage</a> <a href="/venue/gabriadze-wonders-station/">Gabriadze Wonders Station</a> <a href="/venue/philosof-club/">Philosof Club</a></p><p><a href="/e/benefactor-cosmic-love-rotation-onda-dedaena-bari/">Benefactor, Cosmic Love Rotation, Onda</a> <a href="/e/daniel-adikashvilis-kvarteti-da-jemi-1984-jazz-club/">დანიელ ადიკაშვილის კვარტეტი და ჯემი</a> <a href="/e/beka-gochiashvili-temuriko-diasamidze-maxime-respublika/">ბექა გოჩიაშვილი, თემურიკო დიასამიძე, Maxime Machaidze</a> <a href="/e/blue-s-sunday-mechanica-sound-club/">Blue(s) Sunday</a> <a href="/e/nixnoises-dedaena-bari/">NixNoises</a> <a href="/e/mgzavrebi-academy/">მგზავრები</a> <a href="/e/bil-evansis-saghamo-1984-jazz-club/">ბილ ევანსის საღამო</a> <a href="/e/bakhi-shonbergi-gabriadze-wonders-station/">ბახი, შონბერგი</a> <a href="/e/mariam-tskhadadze-quartet-ft-maria-nascimento-1984-jazz-club/">Mariam Tskhadadze Quartet ft. Maria Nascimento</a> <a href="/e/tangos-vorkshopi-juanma-da-tekla-kalakis-teatri/">ტანგოს ვორქშოპი: Juanma და თეკლა</a> <a href="/e/sakartvelos-khmebi-shobis-hangebi-gabriadze-wonders-station/">საქართველოს ხმები: შობის ჰანგები</a> <a href="/e/nika-gabadzis-kvinteti-1984-jazz-club/">ნიკა გაბაძის კვინტეტი</a> <a href="/e/discovery-daft-punk-tribute-academy/">Discovery: Daft Punk Tribute</a> <a href="/e/sashobao-kontserti-kakhidzis-musikaluri-tsentri/">საშობაო კონცერტი</a> <a href="/e/chet-baker-tribute-kemo-quartet-1984-jazz-club/">Chet Baker Tribute: Kemo Quartet</a> <a href="/e/utsnobi-mtatsminda-hall/">უცნობი</a></p></nav><!--/SEO-LINKS-->
 <footer class="end"><div class="in"><p><b>ბოლო განახლება: 2 იანვარი 2027, ღამე.</b> ფასები და ადგილები იცვლება, ამიტომ ყიდვამდე ბილეთის გვერდს ენდე. სპექტაკლების თარიღებიც tkt.ge-დან გადმოვიტანეთ, ხანდახან იცვლება.</p>
@@ -184,7 +182,7 @@ dialog h3{font-size:clamp(32px,7vw,50px);margin:6px 0 12px;overflow-wrap:break-w
 #res .sum{font-size:17px;padding-top:14px}#res .btn{min-height:46px;padding-inline:18px}
 .pk li a+.gr+p+a{display:inline-block;margin-top:10px}
 </style>
-<div id="pbar" hidden></div><div id="toast" role="status"></div>
+<nav id="bn" aria-label="მთავარი"><a href="#top"><svg viewBox="0 0 24 24"><path d="M5 4h14v16l-7-4-7 4z"/></svg>აფიშა</a><button id="bn-cal"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>კალენდარი</button><button id="bn-plan"><svg viewBox="0 0 24 24"><path d="M6 19a2 2 0 1 0 0-.1M18 5a2 2 0 1 0 0-.1M8 19h7a3.500 3.500 0 0 0 0-7H9a3.500 3.500 0 0 1 0-7h7"/></svg>გეგმა</button><button id="bn-fav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500C5 15.600 2.500 12 2.500 8.400A5 5 0 0 1 12 6a5 5 0 0 1 9.500 2.400c0 3.600-2.500 7.200-9.500 12.100z"/></svg>ჩემი სია</button><a href="#read"><svg viewBox="0 0 24 24"><path d="M12 6c-2-1.500-5-2-9-2v14c4 0 7 .5 9 2 2-1.500 5-2 9-2V4c-4 0-7 .5-9 2zM12 6v14"/></svg>წასაკითხი</a></nav><div id="pbar" hidden></div><div id="toast" role="status"></div>
 <dialog id="vt" aria-label="სად წავიდეთ?"><button class="cx" data-cl="vt" aria-label="დახურვა">×</button><div id="vtb"></div></dialog>
 <dialog id="sb" aria-label="დაამატე ივენთი"><button class="cx" data-cl="sb" aria-label="დახურვა">×</button><h3>დაამატე ივენთი</h3><p>ჯერ ჩვენ ვნახავთ და მერე გამოჩნდება საიტზე.</p>
 <form id="sf"><label>სახელი<input name="title" required minlength="3" maxlength="120"></label><label>ადგილი<input name="venue" required minlength="2" maxlength="120"></label>
@@ -766,7 +764,9 @@ const PK=[['ათონელის პაკეტი','ყველა ად
 ['სოლოლაკის პაკეტი','ძველი თბილისის ბარები.',[['Chacha Time','19:30. ვახშამი და ჭაჭა.','ChIJlWV43u0MREARtxd2SZnr_SQ'],['Black Dog Bar','21:30. კრაფტი და კარგი მუსიკა, 02:00-მდე.','ChIJmVeLfvIMREAR97exgr42fiU'],['L\'ADO by Valiko','23:30. DJ-ები ძველ სასახლეში, 04:30-მდე.','ChIJJ-iNG1ANREARB2iyszBFUwo'],['ხინკლის ფაბრიკა','04:00. 24 საათი, თავისუფლების მოედანთან.','ChIJNZkW3FYNREARSbucjO7FRws']]],
 ['კლუბური პაკეტი','ვისაც დილამდე უნდა ცეკვა.',[['ღები','20:00. იაფი და ნოყიერი ვახშამი.','ChIJgWZlKgMNREARH13jH5igU-0'],['Drunk Poets Society','21:30. ლექსი დაწერე, იქნებ გაგიმასპინძლდნენ.','ChIJHZNYMgBzREAR13myJmH5AoM'],['Left Bank','23:30. ცეკვა დილამდე. პირადობა წაიღე.','ChIJCSzTpG8NREARMVoDFxRBX6c'],['ხინკლის ფაბრიკა','გამთენიისას. 24 საათი ღიაა.','ChIJNZkW3FYNREARSbucjO7FRws']]]];
 const PS=['ვახშამი','დალევა და ცეკვა','ბოლოს'],steps=l=>[[PS[0],[l[0]]],[PS[1],l.slice(1,3)],[PS[2],[l[3]]]],gm=(n,g)=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(n.split(',')[0]+' Tbilisi')+'&query_place_id='+g;
-const V=[['all','ყველა'],['music','მუსიკა'],['dance','ცეკვა'],['thea','თეატრი'],['date','პაემანი'],['kids','ბავშვებს'],['see','გამოფენა და ვორქშოპი'],['zeche','ცეხი'],['cheap','30 ₾-მდე'],['fav','ჩემი სია']];
+const V=[['all','ყველა'],['music','მუსიკა'],['dance','ცეკვა'],['thea','თეატრი'],['date','პაემანი'],['kids','ბავშვებს'],['see','გამოფენა და ვორქშოპი'],['cheap','30 ₾-მდე'],['zeche','ცეხი']];
+// ხინკლის აზრი დღის შესახებ: ჯერ კონკრეტული თარიღი, მერე კვირის დღე
+const KD={2:'ბედობაა: როგორც დღეს გაატარებ, ისეთი წელი გექნება. დივანი სარისკო არჩევანია.',6:'ხვალ შობაა, დღეს კი ყველა ამბობს, მხოლოდ ცოტა ხნით გამოვალო.',7:'გილოცავ შობას! საცივი მოითმენს, კონცერტი არა.',13:'ძველით ახალი წელი მოდის. მეორე შანსია მათთვის, ვისაც 31-ში ჩაეძინა.',14:'წელიწადი ოფიციალურად მეორედ დაიწყო. ახლა უკვე საბაბი აღარ გვაქვს.',45:'14 თებერვალია. მაგიდა უნდა დაგეჯავშნა გუშინ. ან შარშან.'},KW=['კვირა საღამოა. ორშაბათს ჯერ ნუ ახსენებ.','ორშაბათს გარეთ გასვლა გმირობად ითვლება.','სამშაბათია. ვინც დღეს გამოვა, ის ნამდვილად შენი ხალხია.','ოთხშაბათია. პატარა გასვლა შაბათამდე მიგიყვანს.','ხუთშაბათი პატარა პარასკევია.','პარასკევია. „ერთ საათში სახლში ვარ“ დღეს არავინ დაიჯერებს.','შაბათია. დივანი ხვალაც ადგილზე იქნება.'];
 const K={kids:'საბავშვო',dance:'ცეკვა',live:'ლაივი',jazz:'ჯაზი',class:'კლასიკა',geo:'ქართული',art:'გამოფენა',work:'ვორქშოპი',thea:'თეატრი',stand:'სტენდაპი',sport:'სპორტი'};
 // ზედა კატეგორია -> რა შედის; ფერი ზედა კატეგორიისაა
 const GP={music:['live','jazz','class','geo'],dance:['dance'],thea:['thea','stand'],kids:['kids'],see:['art','work','sport']},GC={music:'jazz',dance:'dance',thea:'live',kids:'geo',see:'work'},gp=e=>Object.keys(GP).find(g=>GP[g].includes(e.k[0])),gc=e=>GC[gp(e)];
@@ -843,6 +843,9 @@ try{await post('/rest/v1/rpc/submit_event',{j});f.reset();$('sb').close();toast(
 for(const d of ['vt','sb'])$(d).addEventListener('click',e=>{if(e.target==$(d)||e.target.dataset.cl)$(d).close()});
 async function extra(){const l=await post('/rest/v1/rpc/approved_events');for(const x of l||[]){if(!/^https?:\/\//.test(x.link)||!K[x.cat])continue;
 E.push({d:Math.round((Date.parse(x.day+'T00:00Z')-Date.UTC(2027,0,1))/864e5)+1,t:x.time,ti:x.title,v:x.venue,gv:x.venue,p:x.price===''?null:+x.price,f:0,k:[x.cat],u:x.link,n:x.note,id:'s'+x.id,s:(x.title+' '+x.venue).toLowerCase(),sl:'',h:GEO[x.venue]?.[2]??-1,g:GEO[x.venue]||null,o:false,z:false})}if(l?.length)draw()}
+const hit=k=>{if(/^[vetr]:[a-z0-9-]{1,90}$/.test(k))fetch(SB+'/rest/v1/rpc/hit',{method:'POST',keepalive:true,headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify({k})}).catch(()=>{})};
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-t]');if(a&&a.dataset.t)hit('t:'+a.dataset.t)});
+try{if(!sessionStorage.getItem('v')){sessionStorage.setItem('v','1');hit('v:'+document.documentElement.lang)}}catch{}
 function connect(){const vp=new URLSearchParams(location.search).get('vote');extra().catch(()=>{}).then(()=>{if(vp&&/^[0-9a-f]{12}$/.test(vp))openV(vp)});who();pull().catch(()=>{});if(ses)load().catch(()=>{});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)return;pull().catch(()=>{});if(ses&&!dirty&&!busy)mine().catch(()=>{})});
 $('me').onclick=()=>{want=null;openA()};$('ax').onclick=()=>$('au').close();$('au').addEventListener('close',()=>{want=null});
@@ -862,7 +865,7 @@ const nowM=()=>{const n=new Date(Date.now()+144e5);return n.getUTCHours()*60+n.g
 const km=e=>{if(!POS||!e.g||e.g[0]==null)return null;const r=Math.PI/180,a=(e.g[0]-POS[0])*r,b=(e.g[1]-POS[1])*r*Math.cos(POS[0]*r);return 6371*Math.hypot(a,b)},kmT=e=>{const k=km(e);return k==null?'':k<1?Math.round(k*100)*10+' მ':k.toFixed(1)+' კმ'};
 const byN=(a,b)=>(km(a)??99)-(km(b)??99);const byT=(a,b)=>S.near&&POS?byN(a,b):(a.t||'23:58').localeCompare(b.t||'23:58');
 const on=d=>E.filter(e=>!run(e)&&!e.o&&e.d==d&&ok(e)).sort(byT);
-const row=e=>{const f=fav.includes(e.id);return `<article class="e ${e.sold?'sold':''}"><time>${run(e)?rng(e):e.t||(part(e)=='x'?'ღამე':'ნახე')}</time><div class="t"><b>${e.sl?`<a href="e/${e.sl}/">${esc(e.ti)}</a>`:esc(e.ti)}</b>${e.w?`<p class="why">${esc(e.w)}</p>`:''}${e.n?`<p>${esc(e.n)}</p>`:''}<span class="tag ${gc(e)}-c">${K[e.k[0]]}</span>${S.v=='date'&&DL[e.dt]?`<span class="tag dl">${DL[e.dt]}</span>`:''}${isNew(e)?'<span class="nw">ახალი</span>':''}${can(e)?stars(e.id,e.ti):''}</div><div class="v vv"><a href="${map(e.gv)}" target="_blank" rel="noopener">${esc(e.v)}</a>${hd(e)}${gr(e.gv)}</div><span class="p ${e.p===0?'free':''}">${price(e)}</span><span class="hc"><button class="h" data-f="${esc(e.id)}" aria-pressed="${f}" aria-label="ჩემს სიაში: ${esc(e.ti)}"><svg viewBox="0 0 24 24"><path d="M12 20.500C5 15.600 2.500 12 2.500 8.400A5 5 0 0 1 12 6a5 5 0 0 1 9.500 2.400c0 3.600-2.500 7.200-9.500 12.100z"/></svg></button><span class="hn" data-c="${esc(e.id)}"></span></span>${PICKM?`<button class="go pp" data-pp="${esc(e.id)}" aria-pressed="${PICKM.includes(e.id)}">${PICKM.includes(e.id)?'არჩეულია':'ავირჩევ'}</button>`:`<a class="go" href="${esc(e.u)}" target="_blank" rel="noopener">${/tkt|biletebi/.test(e.u)&&!e.sold?'ბილეთი':'დეტალები'}</a>`}</article>`};
+const row=e=>{const f=fav.includes(e.id);return `<article class="e ${e.sold?'sold':''}"><time>${run(e)?rng(e):e.t||(part(e)=='x'?'ღამე':'ნახე')}</time><div class="t"><b>${e.sl?`<a href="e/${e.sl}/">${esc(e.ti)}</a>`:esc(e.ti)}</b>${e.w?`<p class="why">${esc(e.w)}</p>`:''}<span class="tag ${gc(e)}-c">${K[e.k[0]]}</span>${S.v=='date'&&DL[e.dt]?`<span class="tag dl">${DL[e.dt]}</span>`:''}${isNew(e)?'<span class="nw">ახალი</span>':''}${can(e)?stars(e.id,e.ti):''}</div><div class="v vv"><a href="${map(e.gv)}" target="_blank" rel="noopener">${esc(e.v)}</a>${hd(e)}</div><span class="p ${e.p===0?'free':''}">${price(e)}</span><span class="hc"><button class="h" data-f="${esc(e.id)}" aria-pressed="${f}" aria-label="ჩემს სიაში: ${esc(e.ti)}"><svg viewBox="0 0 24 24"><path d="M12 20.500C5 15.600 2.500 12 2.500 8.400A5 5 0 0 1 12 6a5 5 0 0 1 9.500 2.400c0 3.600-2.500 7.200-9.500 12.100z"/></svg></button><span class="hn" data-c="${esc(e.id)}"></span></span>${PICKM?`<button class="go pp" data-pp="${esc(e.id)}" aria-pressed="${PICKM.includes(e.id)}">${PICKM.includes(e.id)?'არჩეულია':'ავირჩევ'}</button>`:`<a class="go" data-t="${e.sl||e.id}" href="${esc(e.u)}" target="_blank" rel="noopener">${/tkt|biletebi/.test(e.u)&&!e.sold?'ბილეთი':'დეტალები'}</a>`}</article>`};
 const hd=e=>{const a=[e.h>=0?HD[e.h]:'',POS?kmT(e):''].filter(Boolean).join(', ');return a?`<small class="hd">${a}</small>`:''};
 const can=e=>{const td=today();if(e.d<td)return true;if(e.d>td)return false;if(run(e)||!e.t)return true;const n=new Date(Date.now()+144e5);return e.t<=String(n.getUTCHours()).padStart(2,'0')+':'+String(n.getUTCMinutes()).padStart(2,'0')};
 const stars=(id,n)=>`<div class="st" data-r="${esc(id)}"><div>${[1,2,3,4,5].map(i=>`<button data-n="${i}" aria-label="${esc(n)}: ${i} ვარსკვლავი">★</button>`).join('')}</div><span></span></div>`;
@@ -871,7 +874,8 @@ const lab=d=>WL[wd(d)]+', '+dm(d)+' '+MN[mo(d)];
 const rng=e=>dm(e.d)+'–'+dm(e.to)+(mo(e.to)!=mo(e.d)?' '+MN[mo(e.to)].slice(0,3):'');
 function draw(){
 const td=today();bars();
-$('vibes').innerHTML=V.map(([k,l])=>`<button class="chip" data-v="${k}" aria-pressed="${k==S.v}">${l}${k=='fav'&&fav.length?' ('+fav.length+')':''}</button>`).join('');
+$('vibes').innerHTML=V.map(([k,l])=>`<button class="chip" data-v="${k}" aria-pressed="${k==S.v}">${l}</button>`).join('');
+head();
 const A=first(S.m),Z=first(S.m+1)-1,LM=Math.max(...E.map(e=>mo(e.d))),FM=Math.max(0,mo(Math.max(1,td)));$('mt').textContent=MN[S.m]+' '+2027;$('prev').disabled=S.m<=FM;$('next').disabled=S.m>=LM;
 let c=[1,2,3,4,5,6,0].map(i=>`<span>${WD[i]}</span>`).join('')+'<i></i>'.repeat((wd(A)+6)%7);
 for(let d=A;d<=Z;d++){const l=on(d),O=['dance','music','thea','see','kids'],top=[...l].sort((a,b)=>!!b.w-!!a.w||(a.sold||0)-(b.sold||0)||O.indexOf(gp(a))-O.indexOf(gp(b))).filter((e,i,r)=>r.findIndex(x=>gp(x)==gp(e))==i).concat(l).filter((e,i,r)=>r.indexOf(e)==i).slice(0,2);
@@ -882,36 +886,54 @@ if(all){const r=E.filter(ok);n=r.length;$('ttl').textContent=S.q?'ძებნ�
 for(const d of [...new Set(r.map(e=>e.d))].sort((a,b)=>a-b))h+=grp(lab(d),'',r.filter(e=>!run(e)&&e.d==d).sort(byT));
 h+=grp(PT[4][1],PT[4][2],r.filter(e=>run(e)));$('parts').innerHTML=''}
 else{const r=[...on(S.day),...E.filter(e=>run(e)&&!e.o&&S.day>=e.d&&S.day<=e.to&&ok(e))],D=S.now?[]:E.filter(e=>e.o&&S.day>=e.d&&S.day<=(e.to||e.d)&&ok(e)).sort(byT);n=r.length;
-$('ttl').textContent=S.now?'ახლა რა ხდება':lab(S.day);
+$('ttl').textContent=S.now?'ახლა რა ხდება':W0()?'კიდევ რა ხდება '+when(S.day):lab(S.day);
 const have=PT.filter(p=>r.some(e=>part(e)==p[0]));if(S.p!='all'&&!have.some(p=>p[0]==S.p))S.p='all';
 $('parts').innerHTML=n?[['all','მთელი დღე'],...have].map(([k,l])=>`<button class="chip" data-p="${k}" aria-pressed="${k==S.p}">${k=='r'?'სხვა':l}</button>`).join(''):'';
-const W=S.p=='all'&&S.v=='all'&&!S.near&&!S.now?r.filter(e=>e.w&&e.d==S.day):[],rest=r.filter(e=>!W.includes(e)),fold=W.length&&rest.length>6&&S.more!=S.day;
-h=S.near&&POS?r.sort(byN).map(row).join(''):grp('ჩვენი არჩევანი','',W)+(fold?`<button class="btn more" id="more">დანარჩენი ${rest.length} ივენთი</button>`:have.filter(p=>S.p=='all'||p[0]==S.p).map(p=>grp(p[1],p[2],rest.filter(e=>part(e)==p[0]))).join(''));
+const W=S.p=='all'&&S.v=='all'&&!S.near&&!S.now&&S.h===''&&!PICKM?wall(S.day):[],PA=S.day==today()&&!S.near?r.filter(e=>!W.includes(e)&&(gone(e)||e.sold)):[],rest=r.filter(e=>!W.includes(e)&&!PA.includes(e)),lim=S.more==S.day?999:10;let left=lim;
+h=S.near&&POS?r.sort(byN).map(row).join(''):have.filter(p=>S.p=='all'||p[0]==S.p).map(p=>{const q=rest.filter(e=>part(e)==p[0]),x=q.slice(0,Math.max(0,left));left-=x.length;return grp(p[1],p[2],x)}).join('')+(S.p=='all'&&rest.length>lim?`<button class="btn more" id="more">კიდევ ${rest.length-lim} ივენთი</button>`:'');
+if(W.length&&!h&&!rest.length)h='<p class="empty">დღეს სულ ესაა, ზემოთ, კედელზე.</p>';
+if(PA.length)h+=`<details class="dly" ${rest.length||W.length?'':'open'}><summary><b>უკვე დაიწყო ან გაიყიდა</b> <span>${PA.length}</span></summary>${PA.map(row).join('')}</details>`;
 if(D.length)h+=`<details class="dly" ${!n||S.v=='see'||S.v=='kids'||S.v=='fav'?'open':''}><summary><b>${PT[5][1]}</b> <span>${D.length}</span><small>${PT[5][2]}</small></summary>${D.map(row).join('')}</details>`}
 $('cnt').textContent=n?n+' ივენთი. '+(S.now?'იწყება უახლოეს 2 საათში.':all?(S.q?'აი, რაც ვიპოვე.':'ეს შენახული გაქვს.'):S.v=='date'?'წყნარი საღამოები ორისთვის.':n>20?'დღეს არჩევანი დიდია.':n>5?'არჩევანი არის.':'ცოტაა, მაგრამ კარგია.'):'';$('hint').textContent=!all&&n&&S.day>=td?'გულით ივენთს შენს სიაში ინახავ. შეფასება დაწყების შემდეგ შეგიძლია.':'';
 $('list').innerHTML=h||`<p class="empty">${S.now?nextUp():S.v=='fav'&&!fav.length?'სია ჯერ ცარიელია. მონიშნე ივენთი გულით და აქ გამოჩნდება.':S.q?'ვერაფერი ვიპოვე. სხვა სიტყვით სცადე.':S.day<=1?'1 იანვრის აფიშა აქ არ არის. ხვალინდელი ნახე.':'ამ დღეს ჯერ არაფერი გვაქვს. სხვა დღე ან კატეგორია ნახე.'}</p>`;paint()}
+const gone=e=>{if(e.d!=today()||!e.t||run(e))return e.d<today();return +e.t.slice(0,2)*60+ +e.t.slice(3)<nowM()-45};
+const when=d=>d==today()?'დღეს':d==today()+1?'ხვალ':dm(d)+' '+MN[mo(d)].slice(0,-1)+'ს';
+function head(){const td=today(),d=S.day;$('h1').textContent='სად წავიდეთ '+when(d)+'?';$('say').textContent=KD[d]||KW[wd(d)];
+const l=[...Array(8)].map((_,i)=>td+i).filter(x=>x>1);
+$('strip').innerHTML=l.map(x=>`<button data-d="${x}" aria-pressed="${x==d}" aria-label="${lab(x)}"><small>${x==td?'დღეს':x==td+1?'ხვალ':WD[wd(x)]}</small><b>${dm(x)}</b></button>`).join('')+`<button id="s-cal" aria-pressed="${!$('calx').hidden}" aria-expanded="${!$('calx').hidden}"><small>${l.includes(d)?'მთელი':dm(d)+' '+MN[mo(d)].slice(0,3)}</small><b>${MN[S.m]}</b></button>`;
+const W=wall(d);$('ton').innerHTML=W.map(poster).join('');$('ton').parentElement.hidden=!W.length}
+// კედელზე: რედაქციის არჩევანი, და თუ არ კმარა, საღამოს სხვადასხვა ჟანრი
+function wall(d){const r=E.filter(e=>!run(e)&&!e.o&&!e.sold&&e.d==d&&(d<today()||!gone(e))),W=r.filter(e=>e.w);for(const e of r.filter(e=>!e.w&&(!e.t||e.t>='17')).sort((a,b)=>(a.p??99)-(b.p??99))){if(W.length>=4)break;if(!W.some(x=>gp(x)==gp(e)))W.push(e)}return W.slice(0,4)}
+const poster=e=>`<a class="po po-${gp(e)}" href="${e.sl?'e/'+e.sl+'/':esc(e.u)}"><span class="pt">${e.t||'ღამე'}</span><b class="${e.ti.length>34?'s':e.ti.length>18?'m':''}">${esc(e.ti)}</b>${e.w?`<p>${esc(e.w)}</p>`:''}<span class="pv">${esc(e.v)}<br>${price(e)}<i data-l="${esc(e.id)}"></i></span></a>`;
 // ახლა არაფერი იწყება: ვაჩვენებთ, რა არის შემდეგი
 function nextUp(){const t=nowM(),l=E.filter(e=>!run(e)&&!e.o&&!e.sold&&e.t&&(S.h===''||e.h==S.h)&&(e.d==today()&&+e.t.slice(0,2)*60+ +e.t.slice(3)>t||e.d==today()+1)).sort((a,b)=>a.d-b.d||a.t.localeCompare(b.t))[0];
 return 'უახლოეს 2 საათში არაფერი იწყება.'+(l?` შემდეგი: ${l.d==today()?'დღეს':'ხვალ'}, ${l.t}, <a href="${l.sl?'e/'+l.sl+'/':esc(l.u)}">${esc(l.ti)}</a>.`:'')}
-function bars(){$('flt').innerHTML=`<button class="chip" id="f-now" aria-pressed="${!!S.now}">ახლა რა ხდება</button><button class="chip" id="f-near" aria-pressed="${!!S.near}">ჩემთან ახლოს</button><select id="f-h" aria-label="უბანი"><option value="">ყველა უბანი</option>${HD.map((x,i)=>`<option value="${i}" ${S.h===i?'selected':''}>${x}</option>`).join('')}</select><button class="chip" id="f-poll" aria-pressed="${!!PICKM}">აირჩიეთ ერთად</button>`;
+function bars(){const nf=(S.now?1:0)+(S.near?1:0)+(S.h!==''?1:0)+(S.p!='all'?1:0);$('fbtn').textContent='ფილტრი'+(nf?' ('+nf+')':'');$('myl').dataset.in=fav.length?'1':'';$('flt').innerHTML=`<button class="chip" id="f-now" aria-pressed="${!!S.now}">ახლა რა ხდება</button><button class="chip" id="f-near" aria-pressed="${!!S.near}">ჩემთან ახლოს</button><select id="f-h" aria-label="უბანი"><option value="">ყველა უბანი</option>${HD.map((x,i)=>`<option value="${i}" ${S.h===i?'selected':''}>${x}</option>`).join('')}</select>`;
 const p=$('pbar');p.hidden=!PICKM;if(PICKM)p.innerHTML=`<span>${PICKM.length<2?'მონიშნე 2 ან 3 ივენთი':PICKM.length+' არჩეულია'}</span><button class="btn" id="p-go" ${PICKM.length<2?'disabled':''}>გაუგზავნე მეგობრებს</button><button class="btn alt" id="p-x">გაუქმება</button>`}
 function near(){if(S.near){S.near=0;POS=null;draw();return}
 if(!navigator.geolocation)return toast('ბრაუზერი მდებარეობას ვერ გვაძლევს.');toast('ვეძებ, სად ხარ.');
 navigator.geolocation.getCurrentPosition(p=>{POS=[p.coords.latitude,p.coords.longitude];S.near=1;toast('უახლოესი ადგილები ზემოთაა.');draw();go()},()=>toast('მდებარეობის გარეშე ვერ დავალაგებ. ბრაუზერში დართე ნება.'),{timeout:12000,maximumAge:3e5})}
+const W0=()=>S.p=='all'&&S.v=='all'&&!S.near&&S.h===''&&!PICKM&&wall(S.day).length;
 function roll(){const td=today();let r=E.filter(e=>!e.sold&&!run(e)&&e.d>=td&&ok(e));const s=r.filter(e=>e.d==S.day);if(s.length)r=s;const e=r[Math.random()*r.length|0];
 $('pick').innerHTML=e?`<p><b>ხინკალმა თქვა და მორჩა:</b></p><p>${lab(e.d)}${e.t?', '+e.t:''}</p><h3>${esc(e.ti)}</h3><p>${esc(e.v)}<br>${price(e)}</p><div class="acts"><a class="go" href="${esc(e.u)}" target="_blank" rel="noopener">${/tkt|biletebi/.test(e.u)?'ბილეთი':'დეტალები'}</a></div>`:'<p>ამ ფილტრით ხინკალიც დაიბნა. სხვა კატეგორია სცადე.</p>'}
 const go=()=>$('day').scrollIntoView();
+function calT(jump){const c=$('calx'),sl=$('strip').scrollLeft;c.hidden=jump?false:!c.hidden;ls('cal',c.hidden?0:1);head();$('strip').scrollLeft=sl;$('s-cal').focus({preventScroll:true});if(!c.hidden)c.scrollIntoView({block:'start'})}
 document.addEventListener('change',e=>{if(e.target.id=='f-h'){S.h=e.target.value===''?'':+e.target.value;draw();$('f-h').focus({preventScroll:true})}});
 document.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;const x=b.dataset;
 const re=s=>document.querySelector(s)?.focus({preventScroll:true});
 if(b.id=='f-now'||b.id=='now2'){S.now=b.id=='now2'||!S.now?1:0;if(S.now){S.day=today();S.m=mo(S.day);S.q='';$('q').value='';S.p='all';if(S.v=='fav')S.v='all'}draw();re('#f-now');if(S.now)go()}
 else if(b.id=='f-near')near();
-else if(b.id=='f-poll'||b.id=='p-x'){PICKM=PICKM?null:[];draw();re('#f-poll');if(PICKM)toast('მონიშნე 2 ან 3 ივენთი და ლინკი ჩატში ჩააგდე.')}
+else if(b.id=='fbtn'){const f=$('fp');f.hidden=!f.hidden;b.setAttribute('aria-expanded',!f.hidden)}
+else if(b.id=='s-cal'||b.id=='bn-cal')calT(b.id=='bn-cal');
+else if(b.id=='myl'||b.id=='bn-fav')need(()=>{S.v='fav';S.now=0;S.q='';$('q').value='';draw();go()});
+else if(b.id=='bn-plan')$('plan').click();
+else if(x.pt){S.pt=x.pt;places()}
+else if(b.id=='f-poll'||b.id=='p-x'){PICKM=PICKM?null:[];draw();if(PICKM)go();if(PICKM)toast('მონიშნე 2 ან 3 ივენთი და ლინკი ჩატში ჩააგდე.')}
 else if(x.pp){if(PICKM.includes(x.pp))PICKM=PICKM.filter(i=>i!=x.pp);else if(PICKM.length<3)PICKM.push(x.pp);else toast('სამზე მეტი ვერ იქნება.');draw();re(`[data-pp="${CSS.escape(x.pp)}"]`)}
 else if(b.id=='p-go')pollNew(b);
 else if(b.id=='addev'||b.id=='addev2')openSub();
 else if(b.id=='more'){S.more=S.day;draw();document.querySelectorAll('#list .e')[PICK[S.day]?.length||0]?.querySelector('.h')?.focus({preventScroll:true})}
-else if(x.d){S.now=0;S.day=+x.d;S.p='all';S.q='';$('q').value='';if(S.v=='fav')S.v='all';draw();re(`[data-d="${x.d}"]`);go()}
+else if(x.d){const top=b.closest('#strip');S.now=0;S.day=+x.d;S.m=mo(S.day);S.p='all';S.q='';$('q').value='';if(S.v=='fav')S.v='all';const sl=$('strip').scrollLeft;draw();$('strip').scrollLeft=sl;re((top?'#strip ':'#cal ')+`[data-d="${x.d}"]`);if(!top)$('top').scrollIntoView()}
 else if(x.v=='fav'&&!ses)need(()=>{S.v='fav';draw();go()});
 else if(x.v){const sl=$('vibes').scrollLeft;S.v=x.v;draw();$('vibes').scrollLeft=sl;re(`[data-v="${x.v}"]`);if(x.v=='fav')go()}
 else if(x.p){S.p=x.p;draw();re(`[data-p="${x.p}"]`)}
@@ -921,13 +943,6 @@ $('q').addEventListener('input',e=>{S.q=e.target.value.trim();draw()});
 $('q').addEventListener('keydown',e=>{if(e.key=='Enter')go()});
 $('rnd').onclick=()=>{roll();$('dlg').showModal()};$('again').onclick=roll;$('close').onclick=()=>$('dlg').close();
 $('dlg').addEventListener('click',e=>{if(e.target==$('dlg'))$('dlg').close()});
-// ---- რა ხდება ამაღამ
-const evg=d=>E.filter(e=>!run(e)&&e.d==d&&!e.sold&&!e.k.includes('kids')&&(!e.t||e.t>='17'));
-function tonight(){const td=today(),ds=[...new Set(E.filter(e=>!run(e)&&e.d>=td&&evg(e.d).length).map(e=>e.d))].sort((a,b)=>a-b),d=ds[0];
-if(!d){$('tonh').textContent='ახალი აფიშა მალე იქნება';$('ton').innerHTML='';return}
-$('tonh').textContent='ჩვენი არჩევანი '+(d==td?'ამაღამ':d==td+1?'ხვალისთვის':lab(d));
-const W=E.filter(e=>e.d==d&&e.w),l=(W.length?W:evg(d)).slice(0,3);
-$('ton').innerHTML=l.map(e=>`<a class="k" href="${e.sl?'e/'+e.sl+'/':esc(e.u)}"><small>${K[e.k[0]]}</small><time>${e.t||'ღამე'}</time><b>${esc(e.ti)}</b><p>${esc(e.w||'')}</p><span>${esc(e.v)}, ${price(e)}<i data-l="${esc(e.id)}" style="font-style:normal"></i></span></a>`).join('');paint()}
 // ---- დამიგეგმე საღამო
 const Q=[['who','ვისთან მიდიხარ?',[['two','პარტნიორთან'],['fr','მეგობრებთან'],['kid','ბავშვთან'],['me','მარტო']]],['mood','რა ხასიათზე ხარ?',[['any','სულერთია'],['calm','მშვიდად მინდა'],['dance','უნდა ვიცეკვო'],['live','ცოცხალი მუსიკა მინდა']]],['bud','რა ღირდეს ერთი ბილეთი?',[[0,'მხოლოდ უფასო'],[30,'30 ₾-მდე'],[60,'60 ₾-მდე'],[999,'მნიშვნელობა არ აქვს']]]];
 const LIKE={two:['jazz','class','live','thea'],fr:['dance','live','geo','stand'],me:['jazz','class','work','art','thea'],kid:['kids']},MOOD={calm:['jazz','class','work','thea'],dance:['dance'],live:['live','jazz']};
@@ -972,7 +987,10 @@ $('pk').innerHTML=PK.map(([n,d,l],i)=>`<article class="pk"><h3>${tr(n)}</h3><p>$
 $('pk').addEventListener('click',ev=>{const b=ev.target.closest('[data-pk]');if(!b)return;const[n,,l]=PK[b.dataset.pk],t=tr(n)+'\n'+steps(l).map(([h,x])=>h+': '+x.map(([a,w])=>tr(a)+', '+tr(w)).join(' ')).join('\n');const no=()=>toast('ვერ დაკოპირდა. სქრინი გადაუღე.');try{navigator.clipboard.writeText(t).then(()=>{toast('დაკოპირდა. ახლა ვინმე დაითანხმე.');boom(b)},no)}catch{no()}});
 $('late').innerHTML=LATE.map(([n,a,p,t,w,g])=>`<article class="lt"><strong>${tr(t)}</strong><b>${esc(tr(n))}</b><div>${gr(g)}</div><p>${tr(w)}</p><p>${tr(a)}</p>${stars('pl-'+n,tr(n))}<div class="ln"><a href="tel:${p.replace(/ /g,'')}">${p}</a><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(n+' Tbilisi')}&query_place_id=${g}" target="_blank" rel="noopener">რუკა</a>${n=='ცეხი'?'<a href="https://www.instagram.com/zeche.tbilisi/" target="_blank" rel="noopener">აფიშა</a>':''}</div></article>`).join('');
 $('spots').innerHTML=SP.map(([h,l])=>`<div><h3>${tr(h)}</h3><ul>${l.map(([n,a,p])=>`<li><b>${tr(n)}</b>${tr(a)} ${gr(n)}${stars('pl-'+n,tr(n))}<a href="tel:${p.replace(/ /g,'')}">${p}</a><a href="${map(n,a)}" target="_blank" rel="noopener">რუკა</a></li>`).join('')}</ul></div>`).join('');
-const start=d=>{S.day=Math.max(2,today());S.m=Math.min(mo(S.day),Math.max(...E.map(e=>mo(e.d))));if(d&&d.S){S={...S,...d.S};if(!Number.isInteger(d.S.m))S.m=mo(S.day);P={...P,...d.P};$('q').value=S.q}draw();tonight();if(d&&d.o)openP()};
+const PTB=[['pk','მზა მარშრუტები'],['late','გვიან ღამით'],...SP.map((x,i)=>['s'+i,x[0]])];
+function places(){const t=S.pt||'pk';$('ptabs').innerHTML=PTB.map(([k,l])=>`<button class="chip" data-pt="${k}" aria-pressed="${k==t}">${tr(l)}</button>`).join('');$('pk').hidden=t!='pk';$('late').hidden=t!='late';$('spots').hidden=t[0]!='s'||t=='pk';[...$('spots').children].forEach((x,i)=>x.hidden=t!='s'+i)}
+places();
+const start=d=>{S.day=Math.max(2,today());S.m=Math.min(mo(S.day),Math.max(...E.map(e=>mo(e.d))));if(d&&d.S){S={...S,...d.S};if(!Number.isInteger(d.S.m))S.m=mo(S.day);P={...P,...d.P};$('q').value=S.q}if(ls('cal')??innerWidth>900)$('calx').hidden=false;draw()};
 start();connect();
 }
 </script><style>
@@ -1008,6 +1026,58 @@ html[data-pal=ghame] .d em:not(.dance-c):not(.jazz-c){color:var(--ink)}html[data
 html:not([data-pal=ghame]) #dn .su,html[data-pal=ghame] #dn .mo{display:none}
 @media(max-width:560px){.hero .top{position:static;padding-top:6px;margin-bottom:-20px}}
 html[data-pal=ghame] .hero .logo span{border-color:var(--sun)}
+/* ===== აფიშების კედელი ===== */
+.hero{background:var(--bg);padding-bottom:30px;overflow:visible}.hero .in{display:block}
+.hero .tb{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:14px}
+.hero .tb .logo{font-weight:900;font-stretch:62.5%;font-size:clamp(28px,3.4vw,42px);color:var(--fg);text-decoration:none}.hero .tb .logo span{border-width:2px}
+.tools{display:flex;align-items:center;gap:2px}.tools svg{width:24px;height:24px}
+#myl{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:none;color:var(--fg)}#myl svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2.2}#myl[data-in="1"] svg{fill:var(--red);stroke:var(--fg)}
+.hero .hl{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding-top:26px}.hl>div{flex:1}
+.hero h1{font-size:clamp(46px,9vw,118px);line-height:.96;letter-spacing:-.01em}
+#say{all:unset;display:block;max-width:34ch;margin-top:12px;font-size:clamp(17px,2vw,23px);line-height:1.35;font-weight:600;color:var(--fg)}#say::after{content:none}
+#kb{flex:none;width:clamp(92px,15vw,190px);padding:0;border:0;background:none}#kb svg{height:auto}
+#strip{display:flex;gap:6px;margin:22px calc(-1*max(16px,4vw)) 0;padding:3px max(16px,4vw);overflow-x:auto;scrollbar-width:none}#strip::-webkit-scrollbar{display:none}
+#strip button{flex:1 0 58px;display:grid;justify-items:center;padding:8px 6px 9px;border:0;border-radius:14px;background:none;color:var(--fg);line-height:1.1}#strip small{font-size:14px;font-weight:700}#strip b{font-size:28px;font-weight:900;font-stretch:62.5%}
+#strip button:hover{background:var(--ray)}#strip button[aria-pressed=true]{background:var(--ink);color:#fff}#strip #s-cal{flex:1 0 104px;box-shadow:inset 0 0 0 2px var(--fg)}#strip #s-cal[aria-pressed=true]{background:none;color:var(--fg);box-shadow:inset 0 0 0 4px var(--fg)}
+.wl{padding-top:20px}.hero .wl[hidden]{display:none}
+#ton{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:stretch}
+.po{position:relative;display:flex;flex-direction:column;min-height:360px;padding:16px 16px 18px;color:#fff;text-decoration:none;background:var(--blue);overflow:hidden;box-shadow:0 2px 0 #0003,0 10px 18px -12px #0008;transition:rotate .18s,translate .18s}
+.po:nth-child(4n+1){rotate:-1.1deg}.po:nth-child(4n+2){rotate:.7deg;translate:0 8px}.po:nth-child(4n+3){rotate:-.4deg}.po:nth-child(4n){rotate:1deg;translate:0 6px}.po:hover{rotate:0deg;translate:0 -4px}
+.po::before{content:"";position:absolute;inset:0;pointer-events:none}.po>*{position:relative}
+.po-music{background:#4a6385}.po-music::before{background:repeating-radial-gradient(circle at 92% 16%,#0000 0 11px,#ffffff2b 11px 13px);mask:radial-gradient(circle at 92% 16%,#000 42%,#0000 70%)}
+.po-dance{background:#1e2633}.po-dance::before{background:radial-gradient(circle,#ecd08c 0 3px,#0000 3.500px) 0 0/22px 22px;mask:linear-gradient(200deg,#000 8%,#0000 46%)}
+.po-thea{background:#a84f38}.po-thea::before{background:repeating-linear-gradient(90deg,#0000 0 20px,#0000002e 20px 40px);mask:linear-gradient(#000,#0000 62%)}
+.po-kids{background:#ecd08c;color:#1e2633}.po-kids::before{background:conic-gradient(from 210deg at 84% 2%,#cf7359 0 60deg,#0000 0),radial-gradient(circle at 62% 17%,#4a6385 0 26px,#0000 27px)}
+.po-see{background:#5d7046}.po-see::before{inset:14px 14px auto auto;width:96px;height:72px;border:5px solid #f8f6f0;box-shadow:inset 0 0 0 8px #0003}
+.pt{font-size:54px;font-weight:900;font-stretch:62.5%;line-height:.9}.po b{margin-top:auto;padding-top:54px;font-size:44px;font-weight:900;font-stretch:62.5%;line-height:1;overflow-wrap:anywhere;hyphens:auto}.po b.m{font-size:35px}.po b.s{font-size:27px;line-height:1.06}
+.po p{margin-top:8px;font-size:16px;font-weight:600;line-height:1.35}.pv{margin-top:12px;padding-top:10px;border-top:3px solid currentColor;font-size:16px;font-weight:800;line-height:1.35}.pv i{font-style:normal}
+/* დღის სია */
+.cal[hidden]{display:none}.cal{padding-block:10px 34px;scroll-margin-top:10px}.cal h2{font-size:30px}.day{border-top:0;padding-block:34px 48px;scroll-margin-top:0}.day h2{font-size:clamp(30px,4.4vw,46px)}
+.sr{display:flex;gap:8px;align-items:center}.sr #q{width:260px}.sr #fbtn{border-width:3px;border-color:var(--ink);min-height:48px}html[data-pal=ghame] .sr #fbtn{border-color:currentColor}
+.day #vibes{margin:10px -4px 0;flex-wrap:nowrap}.day .chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}html[data-pal=ghame] .day .chip[aria-pressed=true]{background:var(--sun);color:var(--ink);border-color:var(--sun)}
+#fp{margin-top:8px;padding:12px;background:var(--tint);border-radius:16px}#fp[hidden]{display:none}html[data-pal=ghame] #fp{background:var(--n2)}#fp #flt{margin:8px 0 0;padding:0 4px;flex-wrap:wrap;overflow:visible}
+.day h3{font-size:24px;margin-top:28px;border-bottom-width:3px}.day h3 small{display:none}
+.e{padding:13px 0}.e .t b{font-size:19px}.e .t .tag{margin-top:5px}.e .vv{gap:0}.hint{margin-top:22px}
+@media(max-width:800px){.e{display:grid;grid-template-columns:54px minmax(0,1fr) 44px;grid-template-areas:"a t h" ". v v" ". p g";gap:2px 10px;align-items:start;padding:14px 0}.e time{grid-area:a;font-size:20px;line-height:1.3}.e .t{grid-area:t}.e .v{grid-area:v;flex-direction:row;flex-wrap:wrap;gap:0 10px;align-items:baseline}.e .p{grid-area:p;align-self:center;font-size:17px}.e .go{grid-area:g;justify-self:end;min-height:40px}.e .hc{grid-area:h;flex-direction:column;margin-top:-8px}.e .t .why{display:none}}
+/* ვერ გადაწყვიტე? */
+.tri{padding-block:44px;background:var(--sun);color:#1e2633}html[data-pal=ghame] .tri{background:#3a475a;color:#fff}.tr3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:18px;border-top:4px solid currentColor}.tr3 button{padding:18px 22px 20px 0;border:0;background:none;text-align:left;color:inherit}.tr3 button+button{padding-left:22px;border-left:3px solid currentColor}.tr3 b{display:block;font-size:27px;font-weight:900;font-stretch:70%;line-height:1.1}.tr3 span{display:block;margin-top:8px;font-size:16px;font-weight:600;max-width:34ch}.tr3 button:hover b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:3px}
+/* წასაკითხი */
+.rd{padding-block:48px;background:var(--card);scroll-margin-top:0}html[data-pal=ghame] .rd{background:var(--n1);color:#fff}.rd .rl{display:grid;grid-template-columns:1.25fr 1fr;gap:0 44px;margin-top:18px}.rd a{display:block;text-decoration:none}.rd .r1{grid-row:span 4;align-self:start;padding:26px;background:var(--ink);color:#fff;min-height:300px;display:flex;flex-direction:column}.rd .r1 b{margin-top:auto;padding-top:60px;font-size:clamp(34px,4.6vw,56px);font-weight:900;font-stretch:62.5%;line-height:1}.rd .r1 span{margin-top:12px;font-size:18px;line-height:1.45}.rd .r2{padding:16px 0;border-top:3px solid currentColor}.rd .r2 b{display:block;font-size:24px;font-weight:900;font-stretch:70%;line-height:1.15}.rd .r2 span{display:block;margin-top:5px;font-size:16px;line-height:1.4}.rd a:hover b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:3px}.rd .all{display:inline-block;margin-top:16px;font-weight:800;text-decoration:underline}
+/* ადგილები */
+.plc{padding-block:48px 40px;background:var(--bg);color:var(--fg)}.plc h2{max-width:18ch}.plc #ptabs{margin:14px -4px 18px}.plc .chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}html[data-pal=ghame] .plc .chip[aria-pressed=true]{background:var(--sun);color:var(--ink);border-color:var(--sun)}
+.plc [hidden]{display:none!important}.plc .src{margin-top:18px;font-size:15px;max-width:70ch}#spots{display:block;color:var(--fg)}#spots h3{display:none}#spots ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0}#spots li{padding:16px;border:0;border-radius:0;background:var(--card);color:#1e2633}html[data-pal=ghame] #spots li{background:var(--n2);color:#fff}
+@media(max-width:900px){#ton,.plc #pk,.plc #late,#spots ul{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;margin-inline:calc(-1*max(16px,4vw));padding:10px max(16px,4vw) 16px;scrollbar-width:none}#ton::-webkit-scrollbar,.plc #pk::-webkit-scrollbar,.plc #late::-webkit-scrollbar,#spots ul::-webkit-scrollbar{display:none}#ton>*{flex:0 0 min(74vw,290px);scroll-snap-align:center}.plc #pk>*{flex:0 0 min(86vw,420px);scroll-snap-align:center}.plc #late>*,#spots li{flex:0 0 min(76vw,300px);scroll-snap-align:center}
+.tr3{grid-template-columns:1fr}.tr3 button+button{padding-left:0;border-left:0;border-top:3px solid currentColor}.rd .rl{grid-template-columns:1fr}.rd .r1{min-height:250px;margin-bottom:8px}.sr{width:100%}.sr #q{flex:1;width:auto}}
+@media(max-width:560px){.hero .top{margin:0}.hero h1{font-size:13.500vw}.hero .hl{padding-top:16px}.hero{padding-bottom:14px}.tools{gap:0}.lg a{width:34px}#myl,#me,#dn{width:40px}.hero .tb .logo{font-size:26px}}
+.hero h1{font-size:clamp(46px,7.4vw,104px)}.po b{hyphens:none;font-size:40px}.po b.m{font-size:31px}.po b.s{font-size:25px}
+.po-kids::before{background:radial-gradient(circle at 88% 30%,#cf7359 0 34px,#0000 35px),radial-gradient(circle at 66% 36%,#4a6385 0 17px,#0000 18px),conic-gradient(from 135deg at 74% 9%,#f8f6f0 0 90deg,#0000 0)}
+.rd .r1{align-self:stretch}.dly{margin-top:26px;border-top-width:3px}.dly summary{font-size:20px;padding:12px 0}.dly+.dly{margin-top:0}
+@media(max-width:800px){.e{grid-template-columns:60px minmax(0,1fr) 44px}}
+@media(max-width:700px){.hero .hl{display:grid;grid-template-columns:minmax(0,1fr) 84px;align-items:center;gap:4px 12px}.hl>div{display:contents}.hero h1{grid-column:1/-1;font-size:min(13.2vw,64px)}#say{margin-top:6px;grid-column:1;grid-row:2}#kb{grid-column:2;grid-row:2;width:84px}#strip{margin-top:10px}#ton>*{min-height:330px}}
+html[data-pal=ghame] #strip button[aria-pressed=true]:not(#s-cal){background:var(--sun);color:#1e2633}html[data-pal=ghame] .po-dance{background:#0f141b;box-shadow:0 0 0 2px #46546a}html[data-pal=ghame] .rd .r1{background:#2d3848}
+@media(max-width:380px){.hero .tb .logo{font-size:22px}.lg a{width:30px}#myl,#me,#dn{width:36px}}
+/* ქვედა მენიუ ტელეფონზე */
+#bn{display:none}@media(max-width:800px){#bn{position:fixed;inset:auto 0 0;z-index:7;display:grid;grid-template-columns:repeat(5,1fr);padding:6px 4px calc(6px + env(safe-area-inset-bottom));background:var(--ink);color:#fff}#bn>*{display:grid;justify-items:center;gap:2px;padding:5px 0;border:0;background:none;color:inherit;font:700 12px/1.2 "Noto Sans Georgian",sans-serif;text-decoration:none}#bn svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}#toast{bottom:calc(84px + env(safe-area-inset-bottom))}#bn :focus-visible{outline-color:var(--sun);outline-offset:-3px}}
 </style>
 <script>{const b=document.getElementById('dn'),go=()=>b.setAttribute('aria-pressed',pal()=='ghame');go();setInterval(go,6e4);
 b.onclick=()=>{mode=document.documentElement.dataset.pal=='ghame'?'beton':'ghame';try{localStorage.setItem('mode',mode)}catch{}go()}}</script>

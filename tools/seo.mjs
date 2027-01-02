@@ -1,6 +1,6 @@
 // index.html-ის ივენთების სიიდან აწყობს გვერდებს Google-ისთვის: თითო ივენთი, თითო ადგილი, კატეგორიები, sitemap.
 // გაშვება: node tools/seo.mjs   (ივენთების სიის ყოველი განახლების შემდეგ)
-import fs from 'node:fs';import {dirname} from 'node:path';import vm from 'node:vm';
+import fs from 'node:fs';import {dirname} from 'node:path';import READ from './read.mjs';import vm from 'node:vm';
 const SITE='https://kalakshi.ge',ROOT=new URL('../',import.meta.url).pathname,rd=f=>fs.readFileSync(ROOT+f,'utf8');
 const SRC={ka:'index.html',en:'en/index.html'};
 function data(f){const s=rd(f),a=s.indexOf("const T='https://tkt.ge"),b=s.indexOf('const SP=',a);if(a<0||b<0)throw Error(f+': ივენთების სია ვერ ვიპოვე');
@@ -70,6 +70,10 @@ ${[bc,...ld].map(LD).join('\n')}</head><body>
 <footer><h2>${A.nav}</h2><nav>${Object.entries(A.C).map(([k,c])=>`<a href="${A.pre}${k}/">${c[0]}</a>`).join('')}<a href="${A.pre}">${A.all}</a></nav><p>${A.note}</p></footer>
 </body></html>
 `);if(!noindex)urls.push([path,l])}
+const SHJS=`<script>document.getElementById('sh').onclick=async e=>{const b=e.currentTarget,u=location.href.split(/[?#]/)[0];try{if(navigator.share)await navigator.share({title:document.title,url:u});else{await navigator.clipboard.writeText(u);b.textContent=b.dataset.c}}catch{}}</script>`;
+// ანონიმური მთვლელი: გვერდის ნახვა და ბილეთის ლინკზე გადასვლა
+const HK=(rd(SRC.ka).match(/SB='([^']+)',KEY='([^']+)'/)||[]).slice(1);
+const HIT=(k,t)=>HK.length?`<script>{const h=k=>fetch('${HK[0]}/rest/v1/rpc/hit',{method:'POST',keepalive:true,headers:{apikey:'${HK[1]}','Content-Type':'application/json'},body:JSON.stringify({k})}).catch(()=>{});h('${k}');${t?`document.querySelectorAll('[data-t]').forEach(a=>a.addEventListener('click',()=>h('${t}')))`:''}}</script>`:'';
 const vs={};for(const g of G.values())(vs[D.ka[g.i[0]].v]??=[]).push(g);
 const VP=Object.fromEntries(Object.entries(vs).filter(([,g])=>g.reduce((a,x)=>a+x.i.length,0)>=3).map(([v])=>[v,'venue/'+slug(v)]));
 // ერთი ჯგუფი სიაში: ახლო თარიღი და ლინკი
@@ -90,12 +94,12 @@ const t0=e.t&&new Date(`${iso(e.d)}T${e.t}:00+04:00`);
 if(up.length)files.set((l=='ka'?'':'en/')+p+'/event.ics',['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//kalakshi.ge//events','BEGIN:VEVENT','UID:'+g.s+'-'+e.d+'@kalakshi.ge','DTSTAMP:'+ymd(TD)+'T000000Z',...(t0&&e.to==e.d?['DTSTART:'+z(t0),'DTEND:'+z(new Date(+t0+72e5))]:['DTSTART;VALUE=DATE:'+ymd(e.d),'DTEND;VALUE=DATE:'+ymd((e.to||e.d)+1)]),'SUMMARY:'+cs(e.ti),'LOCATION:'+cs(e.v+', '+A[city]),'URL:'+url,'END:VEVENT','END:VCALENDAR',''].join('\r\n'));
 const cat=Object.keys(GP).filter(c=>c!='jazz').find(c=>GP[c].includes(e.k[0])),catc=e.k[0]=='jazz'?'jazz':cat;
 const at=(vs[k0.v]||[]).filter(x=>x!=g),sim=all.filter(x=>x!=g&&!at.includes(x)&&D.ka[x.i[0]].k[0]==k0.k[0]&&near(l,x).length).sort((a,b)=>Math.abs(near(l,a)[0].d-e.d)-Math.abs(near(l,b)[0].d-e.d)).slice(0,6);
-const dates=up.length>1?`<ul class="ds">${up.map(x=>`<li><span>${day(l,x)}${x.t?', '+x.t:''}</span><span>${price(l,x)}</span><a href="${esc(x.u)}" target="_blank" rel="noopener">${/tkt|biletebi/.test(x.u)&&!x.sold?A.tick:A.det}</a></li>`).join('')}</ul>`:'';
+const dates=up.length>1?`<ul class="ds">${up.map(x=>`<li><span>${day(l,x)}${x.t?', '+x.t:''}</span><span>${price(l,x)}</span><a data-t href="${esc(x.u)}" target="_blank" rel="noopener">${/tkt|biletebi/.test(x.u)&&!x.sold?A.tick:A.det}</a></li>`).join('')}</ul>`:'';
 const atl=ul(l,at),siml=ul(l,sim);
 page(l,p,{title,desc,ld,noindex:!up.length,crumb:[...(catc?[[A.C[catc][0],SITE+A.pre+catc+'/']]:[]),[e.ti]],body:`<article class="card"><p class="tag">${catc?`<a href="${A.pre}${catc}/">${A.K[e.k[0]]}</a>`:A.K[e.k[0]]||''}</p><h1>${esc(e.ti)}</h1>${w?`<p class="why">${esc(w)}</p>`:''}${up.length?'':`<p class="over">${A.over}</p>`}
 <dl><dt>${A.when}</dt><dd>${when}${dates}</dd><dt>${A.where}</dt><dd>${vp?`<a href="${A.pre}${vp}/">${esc(e.v)}</a>`:esc(e.v)}, ${A[city]}${e.hn?`<br><small>${esc(e.hn)}</small>`:''}</dd><dt>${A.pr}</dt><dd>${pr||A.ask}</dd></dl>${e.n?`<p>${esc(e.n)}</p>`:''}
-<div class="acts">${up.length?`<a class="btn" href="${esc(e.u)}" target="_blank" rel="noopener">${/tkt|biletebi/.test(e.u)&&!e.sold?A.tick:A.det}</a>${e.to==e.d?`<a class="btn alt" href="${esc(gc(e))}" target="_blank" rel="noopener">${A.cal}</a>`:''}<a class="btn alt" href="event.ics">${A.ics}</a>`:''}<a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(k0.v+' Tbilisi').replace(/'/g,'%27')}" target="_blank" rel="noopener">${A.map}</a><button class="btn alt" id="sh" data-c="${A.cop}">${A.share}</button></div>${mapF}</article>
-<script>document.getElementById('sh').onclick=async e=>{const b=e.currentTarget,u=location.href.split(/[?#]/)[0];try{if(navigator.share)await navigator.share({title:document.title,url:u});else{await navigator.clipboard.writeText(u);b.textContent=b.dataset.c}}catch{}}</script>
+<div class="acts">${up.length?`<a class="btn" data-t href="${esc(e.u)}" target="_blank" rel="noopener">${/tkt|biletebi/.test(e.u)&&!e.sold?A.tick:A.det}</a>${e.to==e.d?`<a class="btn alt" href="${esc(gc(e))}" target="_blank" rel="noopener">${A.cal}</a>`:''}<a class="btn alt" href="event.ics">${A.ics}</a>`:''}<a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(k0.v+' Tbilisi').replace(/'/g,'%27')}" target="_blank" rel="noopener">${A.map}</a><button class="btn alt" id="sh" data-c="${A.cop}">${A.share}</button></div>${mapF}</article>
+${SHJS}${HIT('e:'+g.s,'t:'+g.s)}
 ${atl?`<section><h2>${A.at}</h2>${atl}</section>`:''}${siml?`<section><h2>${A.same}</h2>${siml}</section>`:''}`})}
 const list=(path,name,title,desc,h,html,until)=>page(l,path,{until,title:title+' | kalakshi.ge',desc,noindex:!html,crumb:[[name]],body:`<h1>${esc(h)}</h1><p class="lead">${esc(desc)}</p>${html||`<p>${A.none}</p>`}`});
 for(const[v,p]of Object.entries(VP)){const n=D[l][vs[v][0].i[0]].v;list(p,n,A.vt(n),A.vd(n),A.vh(n),ul(l,vs[v]))}
@@ -106,8 +110,16 @@ for(const[c,[n,t,de]]of Object.entries(A.C)){let f=live,ds='',un;const eod=d=>dt
 if(c=='today'){f=e=>live(e)&&on(e,TD,TD);ds=dd(l,TD);un=eod(TD)}else if(c=='weekend'){f=e=>live(e)&&on(e,...W);un=eod(W[1]);ds=dt(W[0]).getUTCMonth()==dt(W[1]).getUTCMonth()?dt(W[0]).getUTCDate()+'–'+dd(l,W[1]):dd(l,W[0])+' – '+dd(l,W[1])}
 else if(c=='date-night')f=e=>live(e)&&e.dt;else if(c=='free')f=e=>live(e)&&e.p===0;else f=e=>live(e)&&GP[c].some(k=>e.k.includes(k));
 const x=s=>s.replace('{d}',ds);list(c,n,x(t),x(de),x(t),ul(l,all,f),un)}}
+// წასაკითხი: tools/read.mjs
+const RT={ka:['წასაკითხი','წასაკითხი თბილისზე: სად წავიდეთ და როგორ არ შევრცხვეთ','მოკლე და მხიარული ტექსტები თბილისის საღამოებზე: ბედობა, ჯაზი, პაემანი, ღამის ხინკალი.','კიდევ წაიკითხე'],en:['Read','Tbilisi reads: where to go and how not to embarrass yourself','Short, cheerful reads about nights out in Tbilisi: Bedoba, jazz, dates and late khinkali.','Read next']};
+const rli=(l,r)=>`<ul class="l">${r.map(x=>`<li><a href="${L[l].pre}read/${x.s}/"><b>${esc(x[l].t)}</b><span>${esc(x[l].d)}</span></a></li>`).join('')}</ul>`;
+for(const l of['ka','en']){const A=L[l],T=RT[l];
+for(const x of READ){const a=x[l],ev=ul(l,all.filter(g=>near(l,g).some(x.f)),e=>live(e)&&x.f(e)).replace(/(<li>.*?<\/li>){9,}/,s=>s.split('</li>').slice(0,8).join('</li>')+'</li>');
+page(l,'read/'+x.s,{title:a.t+' | kalakshi.ge',desc:a.d,crumb:[[T[0],SITE+A.pre+'read/'],[a.t]],ld:[{'@context':'https://schema.org','@type':'Article',headline:a.t,description:a.d,datePublished:x.date,inLanguage:l,image:[SITE+'/og.png'],author:{'@type':'Organization',name:'kalakshi.ge',url:SITE},mainEntityOfPage:SITE+A.pre+'read/'+x.s+'/'}],
+body:`<article class="card art"><h1>${esc(a.t)}</h1><p class="why">${esc(a.d)}</p>${a.b}<div class="acts"><button class="btn alt" id="sh" data-c="${A.cop}">${A.share}</button></div></article>${SHJS}${ev?`<section><h2>${esc(a.l)}</h2>${ev}</section>`:''}<section><h2>${T[3]}</h2>${rli(l,READ.filter(y=>y!=x))}</section>${HIT('r:'+x.s)}`})}
+page(l,'read',{title:T[1]+' | kalakshi.ge',desc:T[2],crumb:[[T[0]]],body:`<h1>${esc(T[1])}</h1><p class="lead">${esc(T[2])}</p>${rli(l,READ)}`})}
 // ძველი გვერდების გასუფთავება და ჩაწერა
-for(const b of['','en/'])for(const d of['e','venue',...Object.keys(L.ka.C)])fs.rmSync(ROOT+b+d,{recursive:true,force:true});
+for(const b of['','en/'])for(const d of['e','venue','read',...Object.keys(L.ka.C)])fs.rmSync(ROOT+b+d,{recursive:true,force:true});
 for(const[f,s]of files){fs.mkdirSync(dirname(ROOT+f),{recursive:true});fs.writeFileSync(ROOT+f,s)}
 // მთავარი გვერდი: სათაური, WebSite მონაცემები და ლინკები
 for(const l of['ka','en']){const A=L[l];let s=rd(SRC[l]);
@@ -119,6 +131,10 @@ const nav=r=>r.map(([n,p])=>`<a href="${A.pre}${p}/">${esc(n)}</a>`).join(' ');
 const i=s.lastIndexOf('<footer');if(i<0)throw Error('footer ვერ ვიპოვე');
 s=s.slice(0,i)+`<!--SEO-LINKS--><style>.sl2{max-width:1120px;margin:0 auto;padding:26px 16px}.sl2 h2{font-size:22px;margin:0 0 10px}.sl2 p{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 10px}.sl2 a{color:inherit;padding:6px 0}</style><nav class="sl2" aria-label="${A.hh}"><h2>${A.hh}</h2><p>${nav(Object.entries(A.C).map(([k,c])=>[c[0],k]))}</p><p>${nav(V)}</p><p>${nav(big)}</p></nav><!--/SEO-LINKS-->\n`+s.slice(i);
 fs.writeFileSync(ROOT+SRC[l],s)}
+// მთავარი გვერდის „წასაკითხი"
+for(const l of['ka','en']){const A=L[l],H={ka:['წასაკითხი, სანამ მზადდები','ყველა ტექსტი'],en:['Read while you get ready','All reads']}[l],s=rd(SRC[l]);
+if(!/<!--READ-->[\s\S]*?<!--\/READ-->/.test(s))throw Error('READ ადგილი ვერ ვიპოვე');
+fs.writeFileSync(ROOT+SRC[l],s.replace(/<!--READ-->[\s\S]*?<!--\/READ-->/,()=>`<!--READ--><section class="rd" id="read"><div class="in"><h2>${H[0]}</h2><div class="rl">${READ.map((x,i)=>`<a class="${i?'r2':'r1'}" href="${A.pre}read/${x.s}/"><b>${esc(x[l].t)}</b><span>${esc(x[l].d)}</span></a>`).join('')}</div><a class="all" href="${A.pre}read/">${H[1]}</a></div></section><!--/READ-->`))}
 const lm=now.toISOString().slice(0,10),ent=(p,x)=>`<url><loc>${SITE}${p}</loc>${x?`<lastmod>${lm}</lastmod>`:''}</url>`;
 fs.writeFileSync(ROOT+'sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+[ent('/',1),ent('/en/',1),...urls.map(([p,l])=>ent(L[l].pre+p+'/',/^(today|weekend)$/.test(p)))].join('\n')+'\n</urlset>\n');
 console.log(`ივენთის გვერდი: ${all.length}, ადგილი: ${Object.keys(VP).length}, sitemap: ${urls.length+2}`);
