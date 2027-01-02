@@ -784,7 +784,7 @@ let fav=[];
 let S={day:2,m:0,v:'all',q:'',p:'all',h:'',now:0,near:0},POS=null,PICKM=null;
 let P={who:'two',mood:'any',bud:30,day:0,i:0};try{P={...P,...JSON.parse(localStorage.getItem('plan')||'{}'),day:0,i:0}}catch{}
 // ---- ანგარიში, გულები და შეფასებები: შენახვა მხოლოდ შესულს შეუძლია (votes.sql)
-const SB='https://ffftaoikytaxxadwyikf.supabase.co',KEY='sb_publishable_tE5ecHU-enONLCFbNETwAw_paDs8g31',GID='';
+const SB='https://ffftaoikytaxxadwyikf.supabase.co',KEY='sb_publishable_tE5ecHU-enONLCFbNETwAw_paDs8g31',GID='752443162132-itnvrmlbfhn74vtkvgh2f87ji4rknmab.apps.googleusercontent.com';
 const ls=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,JSON.stringify(v))}catch{return null}};
 let rate={},base={h:{},r:{}},ses=ls('ses'),ready=null,want=null,dirty=false,busy=false,tt;
 if(ses){const c=ls('mine');if(c){fav=c.h||[];rate=c.r||{}}}else if(!GID){fav=ls('fav')||[];rate=ls('rate')||{}}
