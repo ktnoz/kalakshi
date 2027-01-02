@@ -61,7 +61,7 @@ files.set((l=='ka'?'':'en/')+path+'/index.html',`<!DOCTYPE html>
 <title>${esc(title)}</title><script>${until?`if(Date.now()>${until})location.replace('${A.pre}');`:''}${PAL}</script>
 <meta name="description" content="${esc(desc)}">${noindex?'<meta name="robots" content="noindex,follow">':''}
 <link rel="canonical" href="${u(l)}"><link rel="alternate" hreflang="ka" href="${u('ka')}"><link rel="alternate" hreflang="en" href="${u('en')}"><link rel="alternate" hreflang="x-default" href="${u('ka')}">
-<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml"><link rel="icon" href="/icon-192.png?v=3" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml"><link rel="icon" href="/icon-192.png?v=4" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
 <meta property="og:type" content="website"><meta property="og:site_name" content="kalakshi.ge"><meta property="og:locale" content="${A.loc}"><meta property="og:url" content="${u(l)}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}/${l=='ka'?'og':'og-en'}.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wdth,wght@62.5..100,400..900&display=swap"><link rel="stylesheet" href="/seo.css">
 ${[bc,...ld].map(LD).join('\n')}</head><body>
