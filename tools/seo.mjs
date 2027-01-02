@@ -67,7 +67,7 @@ files.set((l=='ka'?'':'en/')+path+'/index.html',`<!DOCTYPE html>
 ${[bc,...ld].map(LD).join('\n')}</head><body>
 <header><a class="logo" href="${A.pre}" translate="no">kalakshi<span>.ge</span></a><a href="${L[o].pre}${path}/" hreflang="${o}" lang="${o}">${A.other}</a></header>
 <main>${body}</main>
-<footer><h2>${A.nav}</h2><nav>${Object.entries(A.C).map(([k,c])=>`<a href="${A.pre}${k}/">${c[0]}</a>`).join('')}<a href="${A.pre}">${A.all}</a></nav><p>${A.note}</p></footer>
+<footer><h2>${A.nav}</h2><nav>${Object.entries(A.C).map(([k,c])=>`<a href="${A.pre}${k}/">${c[0]}</a>`).join('')}<a href="${A.pre}">${A.all}</a></nav><p>${A.note}</p><p><a href="${A.pre}?add=1">${l=='ka'?'დაამატე ივენთი':'Add an event'}</a> <a href="tel:+995544423567" style="margin-left:14px">+995 544 42 35 67</a></p></footer>
 </body></html>
 `);if(!noindex)urls.push([path,l])}
 const SHJS=`<script>document.getElementById('sh').onclick=async e=>{const b=e.currentTarget,u=location.href.split(/[?#]/)[0];try{if(navigator.share)await navigator.share({title:document.title,url:u});else{await navigator.clipboard.writeText(u);b.textContent=b.dataset.c}}catch{}}</script>`;
