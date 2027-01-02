@@ -18,7 +18,7 @@ const GP={concerts:['live','jazz','class','geo'],jazz:['jazz'],clubs:['dance'],t
 const L={
 ka:{pre:'/',html:'ka',loc:'ka_GE',home:'მთავარი',mn:'იანვარი,თებერვალი,მარტი,აპრილი,მაისი,ივნისი,ივლისი,აგვისტო,სექტემბერი,ოქტომბერი,ნოემბერი,დეკემბერი'.split(','),wl:'კვირა,ორშაბათი,სამშაბათი,ოთხშაბათი,ხუთშაბათი,პარასკევი,შაბათი'.split(','),
 K:{kids:'საბავშვო',dance:'ცეკვა',live:'ლაივი',jazz:'ჯაზი',class:'კლასიკა',geo:'ქართული',art:'გამოფენა',work:'ვორქშოპი',thea:'თეატრი',stand:'სტენდაპი',sport:'სპორტი'},
-city:'თბილისი',rust:'რუსთავი',when:'როდის',where:'სად',pr:'ფასი',free:'უფასო',sold:'გაყიდულია',ask:'ფასი ბილეთის გვერდზე ნახე',from:'-დან',tick:'ბილეთი',det:'დეტალები',map:'რუკაზე ნახვა',cal:'ჩაამატე კალენდარში',ics:'Apple / Outlook კალენდარი',share:'გაუგზავნე მეგობარს',cop:'ლინკი დაკოპირდა',over:'ეს ივენთი უკვე ჩაიარა.',more:'კიდევ',evs:'ივენთი',note:'დრო და ფასი იცვლება, ამიტომ ყიდვამდე ბილეთის გვერდს გადახედე.',all:'მთელი კალენდარი',same:'მსგავსი ივენთები',at:'ამავე ადგილას',other:'English',nav:'კიდევ ნახე',vt:v=>`${v}: აფიშა და ბილეთები, თბილისი`,vd:(v,n)=>`${v}, თბილისი: უახლოესი ივენთები, თარიღები, ფასები და ბილეთების ლინკები.`,vh:v=>`${v}: რა ხდება`,
+city:'თბილისი',rust:'რუსთავი',when:'როდის',where:'სად',pr:'ფასი',free:'უფასო',sold:'გაყიდულია',ask:'ფასი ბილეთის გვერდზე ნახე',from:'-დან',tick:'ბილეთი',det:'დეტალები',map:'რუკაზე ნახვა',cal:'ჩაამატე კალენდარში',ics:'Apple / Outlook კალენდარი',share:'გაუგზავნე მეგობარს',cop:'ლინკი დაკოპირდა',over:'ეს ივენთი უკვე ჩაიარა.',more:'კიდევ',evs:'ივენთი',note:'დრო და ფასი იცვლება, ამიტომ ყიდვამდე ბილეთის გვერდს გადახედე.',all:'მთელი კალენდარი',same:'მსგავსი ივენთები',at:'ამავე ადგილას',other:'EN',nav:'კიდევ ნახე',vt:v=>`${v}: აფიშა და ბილეთები, თბილისი`,vd:(v,n)=>`${v}, თბილისი: უახლოესი ივენთები, თარიღები, ფასები და ბილეთების ლინკები.`,vh:v=>`${v}: რა ხდება`,
 none:'ახლა აქ ივენთი არ გვაქვს. მთელ კალენდარს გადახედე.',
 title:'ივენთები თბილისში დღეს და შაბათ-კვირას | kalakshi.ge',hh:'ივენთები თბილისში',
 C:{today:['დღეს','რა ხდება დღეს თბილისში, {d}: ივენთები','დღევანდელი ივენთები თბილისში, {d}: კონცერტები, კლუბები, თეატრი და საბავშვო ივენთები. დრო, ადგილი და ფასი.'],
@@ -33,7 +33,7 @@ exhibitions:['გამოფენები','გამოფენები �
 free:['უფასო','უფასო ივენთები თბილისში','უფასო ივენთები თბილისში: კონცერტები, წვეულებები და გამოფენები, სადაც ბილეთი არ გჭირდება.']}},
 en:{pre:'/en/',html:'en',loc:'en_US',home:'Home',mn:'January,February,March,April,May,June,July,August,September,October,November,December'.split(','),wl:'Sunday,Monday,Tuesday,Wednesday,Thursday,Friday,Saturday'.split(','),
 K:{kids:'Kids',dance:'Dance',live:'Live',jazz:'Jazz',class:'Classical',geo:'Georgian',art:'Exhibition',work:'Workshop',thea:'Theatre',stand:'Stand-up',sport:'Sport'},
-city:'Tbilisi',rust:'Rustavi',when:'When',where:'Where',pr:'Price',free:'Free',sold:'Sold out',ask:'See the ticket page',from:'',tick:'Tickets',det:'Details',map:'Open map',cal:'Add to calendar',ics:'Apple / Outlook calendar',share:'Send to a friend',cop:'Link copied',over:'This event is over.',more:'more',evs:'events',note:'Times and prices change, so check the ticket page before you pay.',all:'Full calendar',same:'Similar events',at:'At the same venue',other:'ქართული',nav:'See also',vt:v=>`${v}, Tbilisi: events and tickets`,vd:(v,n)=>`Upcoming events at ${v} in Tbilisi, with dates, prices and ticket links.`,vh:v=>`What’s on at ${v}`,
+city:'Tbilisi',rust:'Rustavi',when:'When',where:'Where',pr:'Price',free:'Free',sold:'Sold out',ask:'See the ticket page',from:'',tick:'Tickets',det:'Details',map:'Open map',cal:'Add to calendar',ics:'Apple / Outlook calendar',share:'Send to a friend',cop:'Link copied',over:'This event is over.',more:'more',evs:'events',note:'Times and prices change, so check the ticket page before you pay.',all:'Full calendar',same:'Similar events',at:'At the same venue',other:'KA',nav:'See also',vt:v=>`${v}, Tbilisi: events and tickets`,vd:(v,n)=>`Upcoming events at ${v} in Tbilisi, with dates, prices and ticket links.`,vh:v=>`What’s on at ${v}`,
 none:'Nothing listed here right now. Have a look at the full calendar.',
 title:'Events in Tbilisi today and this weekend | kalakshi.ge',hh:'Events in Tbilisi',
 C:{today:['Today','What’s on in Tbilisi today, {d}: events','Events in Tbilisi today, {d}: concerts, clubs, theatre and kids’ events, with times, venues and prices.'],
@@ -61,7 +61,7 @@ files.set((l=='ka'?'':'en/')+path+'/index.html',`<!DOCTYPE html>
 <title>${esc(title)}</title><script>${until?`if(Date.now()>${until})location.replace('${A.pre}');`:''}${PAL}</script>
 <meta name="description" content="${esc(desc)}">${noindex?'<meta name="robots" content="noindex,follow">':''}
 <link rel="canonical" href="${u(l)}"><link rel="alternate" hreflang="ka" href="${u('ka')}"><link rel="alternate" hreflang="en" href="${u('en')}"><link rel="alternate" hreflang="x-default" href="${u('ka')}">
-<link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml"><link rel="icon" href="/icon-192.png?v=4" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
+<link rel="icon" href="/favicon.svg?v=5" type="image/svg+xml"><link rel="icon" href="/icon-192.png?v=5" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=5">
 <meta property="og:type" content="website"><meta property="og:site_name" content="kalakshi.ge"><meta property="og:locale" content="${A.loc}"><meta property="og:url" content="${u(l)}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}/${l=='ka'?'og':'og-en'}.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wdth,wght@62.5..100,400..900&display=swap"><link rel="stylesheet" href="/seo.css">
 ${[bc,...ld].map(LD).join('\n')}</head><body>
@@ -110,6 +110,10 @@ for(const[c,[n,t,de]]of Object.entries(A.C)){let f=live,ds='',un;const eod=d=>dt
 if(c=='today'){f=e=>live(e)&&on(e,TD,TD);ds=dd(l,TD);un=eod(TD)}else if(c=='weekend'){f=e=>live(e)&&on(e,...W);un=eod(W[1]);ds=dt(W[0]).getUTCMonth()==dt(W[1]).getUTCMonth()?dt(W[0]).getUTCDate()+'–'+dd(l,W[1]):dd(l,W[0])+' – '+dd(l,W[1])}
 else if(c=='date-night')f=e=>live(e)&&e.dt;else if(c=='free')f=e=>live(e)&&e.p===0;else f=e=>live(e)&&GP[c].some(k=>e.k.includes(k));
 const x=s=>s.replace('{d}',ds);list(c,n,x(t),x(de),x(t),ul(l,all,f),un)}}
+// ყველა კატეგორია, ადგილი და ივენთი ერთ გვერდზე; მთავარი გვერდის ბოლოში მხოლოდ ერთი ლინკია
+for(const l of['ka','en']){const A=L[l],[h,de,a1,a2]={ka:['ყველა ივენთი და ადგილი','თბილისის ივენთების სრული სია თარიღების მიხედვით, კატეგორიები და ადგილები.','კატეგორიები','ადგილები'],en:['All events and venues','Every event in Tbilisi we know about, by date, with categories and venues.','Categories','Venues']}[l];
+const ln=r=>`<p class="cols">${r.map(([n,p])=>`<a href="${A.pre}${p}/">${esc(n)}</a>`).join('')}</p>`;
+page(l,'all',{title:h+' | kalakshi.ge',desc:de,crumb:[[h]],body:`<h1>${h}</h1><h2>${a1}</h2>${ln(Object.entries(A.C).map(([k,c])=>[c[0],k]))}<h2>${a2}</h2>${ln(Object.entries(VP).map(([v,p])=>[D[l][vs[v][0].i[0]].v,p]).sort((a,b)=>a[0].localeCompare(b[0],l)))}<h2>${A.hh}</h2>${ul(l,all)}`})}
 // წასაკითხი: tools/read.mjs
 const RT={ka:['წასაკითხი','წასაკითხი თბილისზე: სად წავიდეთ და როგორ არ შევრცხვეთ','მოკლე და მხიარული ტექსტები თბილისის საღამოებზე: ბედობა, ჯაზი, პაემანი, ღამის ხინკალი.','კიდევ წაიკითხე'],en:['Read','Tbilisi reads: where to go and how not to embarrass yourself','Short, cheerful reads about nights out in Tbilisi: Bedoba, jazz, dates and late khinkali.','Read next']};
 const rli=(l,r)=>`<ul class="l">${r.map(x=>`<li><a href="${L[l].pre}read/${x.s}/"><b>${esc(x[l].t)}</b><span>${esc(x[l].d)}</span></a></li>`).join('')}</ul>`;
@@ -119,17 +123,12 @@ page(l,'read/'+x.s,{title:a.t+' | kalakshi.ge',desc:a.d,crumb:[[T[0],SITE+A.pre+
 body:`<article class="card art"><h1>${esc(a.t)}</h1><p class="why">${esc(a.d)}</p>${a.b}<div class="acts"><button class="btn alt" id="sh" data-c="${A.cop}">${A.share}</button></div></article>${SHJS}${ev?`<section><h2>${esc(a.l)}</h2>${ev}</section>`:''}<section><h2>${T[3]}</h2>${rli(l,READ.filter(y=>y!=x))}</section>${HIT('r:'+x.s)}`})}
 page(l,'read',{title:T[1]+' | kalakshi.ge',desc:T[2],crumb:[[T[0]]],body:`<h1>${esc(T[1])}</h1><p class="lead">${esc(T[2])}</p>${rli(l,READ)}`})}
 // ძველი გვერდების გასუფთავება და ჩაწერა
-for(const b of['','en/'])for(const d of['e','venue','read',...Object.keys(L.ka.C)])fs.rmSync(ROOT+b+d,{recursive:true,force:true});
+for(const b of['','en/'])for(const d of['e','venue','read','all',...Object.keys(L.ka.C)])fs.rmSync(ROOT+b+d,{recursive:true,force:true});
 for(const[f,s]of files){fs.mkdirSync(dirname(ROOT+f),{recursive:true});fs.writeFileSync(ROOT+f,s)}
 // მთავარი გვერდი: სათაური, WebSite მონაცემები და ლინკები
 for(const l of['ka','en']){const A=L[l];let s=rd(SRC[l]);
 s=s.replace(/\n?<!--SEO-HEAD-->[\s\S]*?<!--\/SEO-HEAD-->/g,'').replace(/\n?<!--SEO-LINKS-->[\s\S]*?<!--\/SEO-LINKS-->/g,'').replace(/<title>[^<]*<\/title>/,()=>`<title>${A.title}</title>`);
 s=s.replace('</head>',()=>`\n<!--SEO-HEAD-->${LD({'@context':'https://schema.org','@type':'WebSite',name:'kalakshi.ge',alternateName:['Kalakshi','ქალაქში','kalakshi'],url:SITE+'/',inLanguage:['ka','en'],publisher:{'@type':'Organization',name:'kalakshi.ge',url:SITE+'/',logo:SITE+'/icon-192.png',email:'kalakshievents@gmail.com',telephone:'+995544423567',sameAs:['https://www.instagram.com/kalakshi.ge/','https://www.facebook.com/kalakshi.ge']}})}<!--/SEO-HEAD--></head>`);
-const V=Object.entries(VP).sort((a,b)=>vs[b[0]].length-vs[a[0]].length).slice(0,16).map(([v,p])=>[D[l][vs[v][0].i[0]].v,p]);
-const big=all.map(g=>[g,near(l,g)[0]]).filter(x=>x[1]&&x[1].w).sort((a,b)=>a[1].d-b[1].d).slice(0,16).map(([g,e])=>[e.ti,pathOf(g)]);
-const nav=r=>r.map(([n,p])=>`<a href="${A.pre}${p}/">${esc(n)}</a>`).join(' ');
-const i=s.lastIndexOf('<footer');if(i<0)throw Error('footer ვერ ვიპოვე');
-s=s.slice(0,i)+`<!--SEO-LINKS--><style>.sl2{max-width:1120px;margin:0 auto;padding:26px 16px}.sl2 h2{font-size:22px;margin:0 0 10px}.sl2 p{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 10px}.sl2 a{color:inherit;padding:6px 0}</style><nav class="sl2" aria-label="${A.hh}"><h2>${A.hh}</h2><p>${nav(Object.entries(A.C).map(([k,c])=>[c[0],k]))}</p><p>${nav(V)}</p><p>${nav(big)}</p></nav><!--/SEO-LINKS-->\n`+s.slice(i);
 fs.writeFileSync(ROOT+SRC[l],s)}
 // მთავარი გვერდის „წასაკითხი"
 for(const l of['ka','en']){const A=L[l],H={ka:['წასაკითხი, სანამ მზადდები','ყველა ტექსტი'],en:['Read while you get ready','All reads']}[l],s=rd(SRC[l]);
